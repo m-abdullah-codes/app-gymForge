@@ -1,98 +1,102 @@
-import * as Device from 'expo-device';
-import { Platform, StyleSheet } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { StyleSheet, View } from "react-native";
+import { router } from "expo-router";
+import { AppText } from "@/components/ui/AppText";
+import { MembershipCard } from "@/components/MembershipCard";
+import { Button, Card, Divider, Row, Screen } from "@/components/ui/primitives";
+import { space } from "@/theme";
+import { useStore } from "@/store";
+import { addDays, formatShort, todayISO } from "@/engines/dates";
 
-import { AnimatedIcon } from '@/components/animated-icon';
-import { HintRow } from '@/components/hint-row';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { WebBadge } from '@/components/web-badge';
-import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
+export default function MembershipHub() {
+  const onboarded = useStore((s) => s.onboarded);
+  const answers = useStore((s) => s.answers);
+  const streak = useStore((s) => s.streak);
+  const memberSinceISO = streak?.planStartISO ?? todayISO();
+  const validThroughISO = addDays(memberSinceISO, 30);
 
-function getDevMenuHint() {
-  if (Platform.OS === 'web') {
-    return <ThemedText type="small">use browser devtools</ThemedText>;
-  }
-  if (Device.isDevice) {
-    return (
-      <ThemedText type="small">
-        shake device or press <ThemedText type="code">m</ThemedText> in terminal
-      </ThemedText>
-    );
-  }
-  const shortcut = Platform.OS === 'android' ? 'cmd+m (or ctrl+m)' : 'cmd+d';
   return (
-    <ThemedText type="small">
-      press <ThemedText type="code">{shortcut}</ThemedText>
-    </ThemedText>
-  );
-}
+    <Screen>
+      <View style={styles.header}>
+        <AppText variant="display">Your Membership</AppText>
+      </View>
 
-export default function HomeScreen() {
-  return (
-    <ThemedView style={styles.container}>
-      <SafeAreaView style={styles.safeArea}>
-        <ThemedView style={styles.heroSection}>
-          <AnimatedIcon />
-          <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
-          </ThemedText>
-        </ThemedView>
+      <View style={styles.cardBleed}>
+        <MembershipCard name={answers?.name} validThroughISO={validThroughISO} />
+      </View>
 
-        <ThemedText type="code" style={styles.code}>
-          get started
-        </ThemedText>
+      <View style={styles.cta}>
+        {onboarded ? (
+          <Button label="Continue training" kind="primary" onPress={() => router.replace("/(tabs)/workouts")} />
+        ) : (
+          <Button label="Start Onboarding" kind="accent" onPress={() => router.push("/onboarding")} />
+        )}
+      </View>
 
-        <ThemedView type="backgroundElement" style={styles.stepContainer}>
-          <HintRow
-            title="Try editing"
-            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
-          />
-          <HintRow title="Dev tools" hint={getDevMenuHint()} />
-          <HintRow
-            title="Fresh start"
-            hint={<ThemedText type="code">npm run reset-project</ThemedText>}
-          />
-        </ThemedView>
+      {!onboarded && (
+        <AppText variant="caption" tone="ink3" style={styles.onboardingHint}>
+          A few quick questions pick your training plan and meal plan.
+        </AppText>
+      )}
 
-        {Platform.OS === 'web' && <WebBadge />}
-      </SafeAreaView>
-    </ThemedView>
+      {onboarded && (
+        <View style={styles.details}>
+          <AppText variant="micro" tone="ink3" style={styles.eyebrow}>
+            Membership
+          </AppText>
+          <Card flat>
+            <Row>
+              <View style={{ flex: 1 }}>
+                <AppText variant="bodyMedium">Member since</AppText>
+              </View>
+              <AppText variant="body" tone="ink2">
+                {formatShort(streak?.planStartISO ?? todayISO())}
+              </AppText>
+            </Row>
+            <Divider />
+            <Row>
+              <View style={{ flex: 1 }}>
+                <AppText variant="bodyMedium">Home gym</AppText>
+              </View>
+              <AppText variant="body" tone="ink2">
+                Contour Downtown
+              </AppText>
+            </Row>
+            <Divider />
+            <Row onPress={() => router.push("/settings")}>
+              <View style={{ flex: 1 }}>
+                <AppText variant="bodyMedium">Settings & plan</AppText>
+              </View>
+              <AppText variant="body" tone="ink3">
+                ›
+              </AppText>
+            </Row>
+          </Card>
+        </View>
+      )}
+    </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    flexDirection: 'row',
+  header: {
+    marginTop: space(8),
+    marginBottom: space(7),
   },
-  safeArea: {
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    alignItems: 'center',
-    gap: Spacing.three,
-    paddingBottom: BottomTabInset + Spacing.three,
-    maxWidth: MaxContentWidth,
+  eyebrow: {
+    textTransform: "uppercase",
+    marginBottom: space(2),
   },
-  heroSection: {
-    alignItems: 'center',
-    justifyContent: 'center',
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    gap: Spacing.four,
+  cardBleed: {
+    marginHorizontal: -space(4),
   },
-  title: {
-    textAlign: 'center',
+  cta: {
+    marginTop: space(7),
   },
-  code: {
-    textTransform: 'uppercase',
+  onboardingHint: {
+    textAlign: "center",
+    marginTop: space(4),
   },
-  stepContainer: {
-    gap: Spacing.three,
-    alignSelf: 'stretch',
-    paddingHorizontal: Spacing.three,
-    paddingVertical: Spacing.four,
-    borderRadius: Spacing.four,
+  details: {
+    marginTop: space(8),
   },
 });

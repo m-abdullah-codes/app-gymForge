@@ -1,0 +1,548 @@
+%=====================================================================
+%  FORGE by Contour Systems -- Pitch Document
+%  Confidential -- Prepared for La Forza Gym
+%  Compile: pdflatex forge-pitch.tex  (run twice for headers/refs)
+%=====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.3cm,bottom=2.3cm,left=2.3cm,right=2.3cm]{geometry}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+\usepackage[most,raster,skins,breakable]{tcolorbox}
+\usepackage{tikz}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+%---------------------------------------------------------------------
+%  Brand colours
+%---------------------------------------------------------------------
+\definecolor{contourRed}{HTML}{D62828}   % single accent
+\definecolor{ink}{HTML}{1A1A1A}          % near-black
+\definecolor{softgray}{HTML}{8A8A8A}
+\definecolor{techgray}{HTML}{EFEFEF}
+\definecolor{paper}{HTML}{FFFFFF}
+\definecolor{redwash}{HTML}{FBEAEA}
+
+\color{ink}
+
+%---------------------------------------------------------------------
+%  Headings
+%---------------------------------------------------------------------
+\setcounter{secnumdepth}{0}
+\titleformat{\section}
+  {\normalfont\LARGE\bfseries\color{ink}}{}{0em}{}
+  [\vspace{3pt}{\color{contourRed}\rule{\linewidth}{2.5pt}}]
+\titlespacing*{\section}{0pt}{18pt}{10pt}
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{contourRed}}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{12pt}{3pt}
+
+%---------------------------------------------------------------------
+%  Lists
+%---------------------------------------------------------------------
+\setlist[itemize]{leftmargin=1.5em,itemsep=3pt,topsep=4pt,parsep=0pt,
+  label=\textcolor{contourRed}{\footnotesize$\blacksquare$}}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=4pt,topsep=4pt}
+
+%---------------------------------------------------------------------
+%  Header / footer
+%---------------------------------------------------------------------
+\setlength{\headheight}{22pt}
+\addtolength{\topmargin}{-8pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{softgray}\textbf{FORGE}\ \textcolor{contourRed}{$\bullet$}\ Contour Systems}
+\fancyhead[R]{\footnotesize\color{softgray}Confidential --- Prepared for La Forza Gym}
+\fancyfoot[C]{\footnotesize\color{softgray}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{softgray!50}\leaders\hrule height \headrulewidth\hfill}}
+
+%---------------------------------------------------------------------
+%  Callout boxes
+%---------------------------------------------------------------------
+% Technical detail box -- deliberately distinct from the plain narrative
+\newtcolorbox{techbox}[1][Under the hood --- the technical detail]{%
+  breakable, enhanced, sharp corners=all,
+  colback=techgray, colframe=ink, boxrule=0.6pt,
+  borderline west={3pt}{0pt}{contourRed},
+  coltitle=white, colbacktitle=ink,
+  fonttitle=\bfseries\footnotesize\sffamily,
+  title={\MakeUppercase{#1}},
+  left=12pt,right=11pt,top=8pt,bottom=9pt,
+  fontupper=\small}
+
+% Pull-quote / key message box
+\newtcolorbox{keybox}{%
+  enhanced, sharp corners=all, colback=redwash, colframe=contourRed,
+  boxrule=0pt, borderline west={4pt}{0pt}{contourRed},
+  left=13pt,right=13pt,top=9pt,bottom=9pt,
+  fontupper=\large\color{ink}}
+
+% Small label used inside technical boxes
+\newcommand{\techlabel}[1]{\textbf{\textcolor{contourRed}{#1}}\ }
+
+%=====================================================================
+\begin{document}
+
+%=====================================================================
+%  COVER
+%=====================================================================
+\begin{titlepage}
+\thispagestyle{empty}
+\color{ink}
+\raggedright
+
+\vspace*{0.4cm}
+{\footnotesize\color{softgray}\textbf{CONTOUR SYSTEMS}\quad\textcolor{contourRed}{$\bullet$}\quad PRODUCT PROSPECTUS}
+
+\vspace{2.4cm}
+
+{\color{contourRed}\rule{5cm}{4pt}}
+
+\vspace{0.7cm}
+
+{\fontsize{92}{92}\selectfont\bfseries FORGE}
+
+\vspace{0.5cm}
+
+{\LARGE\bfseries The complete system that runs your gym\\[4pt]
+--- and keeps your members coming back.}
+
+\vspace{0.9cm}
+
+{\large\color{softgray}A beautiful phone app for your members, plus a control
+room for you. Built for one job: to make people stay.}
+
+\vfill
+
+% Personalised confidential block
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=white,colframe=ink,
+  boxrule=1pt,borderline west={5pt}{0pt}{contourRed},
+  left=16pt,right=16pt,top=12pt,bottom=12pt,width=\linewidth]
+{\footnotesize\color{softgray}\textbf{CONFIDENTIAL}}\\[4pt]
+{\LARGE\bfseries Prepared exclusively for La~Forza~Gym}\\[6pt]
+{\color{softgray}This document and the demo application accompanying it are
+shared in confidence for La~Forza~Gym's review. Please do not circulate.}
+\end{tcolorbox}
+
+\vspace{0.5cm}
+
+\noindent\colorbox{ink}{%
+\parbox[c][1.35cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \hspace{6pt}\color{white}\footnotesize
+  \textbf{Contour Systems}\quad\textcolor{contourRed}{|}\quad
+  +44~7459~941603\quad\textcolor{contourRed}{|}\quad
+  contact@contoursystems.co\hfill
+  \textsc{July 2026}\hspace{6pt}}}
+
+\end{titlepage}
+
+%=====================================================================
+%  A NOTE FOR THE OWNER
+%=====================================================================
+\section{A note for the owner}
+
+You built a gym that people are proud to walk into. \textbf{Forge} is built to
+keep it that way --- full, busy, and hard for anyone to leave.
+
+Think of Forge as two things working together. The first is a beautiful app that
+lives on every member's phone: their workout, their meals, their progress, and a
+little community, all in one place. The second is a private control room for you
+and your trainers, where you run the whole gym from one screen. Members see the
+app. You get the power behind it.
+
+Everything in this document does one of three things for La~Forza:
+
+\begin{itemize}
+  \item \textbf{Keeps members longer.} People who see their progress and build a
+  daily streak do not quietly cancel. Forge is designed, screen by screen, to
+  make coming back feel good.
+  \item \textbf{Saves you and your trainers work --- and makes you look
+  world-class.} The boring jobs get easier, and your gym shows up on members'
+  phones looking like the most modern club in the city.
+  \item \textbf{Keeps you ahead.} You offer something the gym down the road
+  simply cannot: a full digital experience with your name on it.
+\end{itemize}
+
+\begin{keybox}
+Forge, in one line: a premium app your members love, plus a simple control room
+for you --- working together to make people stay.
+\end{keybox}
+
+\subsection{What's inside this document}
+A quick look at your members' app \textbullet\ the two ``brains'' that make it
+smart \textbullet\ the 16 ready-made programs \textbullet\ your owner control
+room \textbullet\ how this grows your income \textbullet\ what's included \textbullet\
+how we film your gym \textbullet\ and exactly what happens if you say yes.
+
+\vspace{4pt}
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=techgray,colframe=softgray!60,
+  boxrule=0.5pt,left=12pt,right=12pt,top=7pt,bottom=7pt,fontupper=\small]
+\textbf{A note on today's demo.} Everything marked \textit{``Available in your
+demo today''} is live in the app your Contour Systems representative is holding.
+Everything marked \textit{``Included with your subscription''} is part of the
+full platform we set up for your gym. You are seeing the member's side today; the
+owner and trainer tools are built and ready to switch on for La~Forza.
+\end{tcolorbox}
+
+%=====================================================================
+%  WHY NOW
+%=====================================================================
+\section{Why a gym app, and why now}
+
+Most members do not quit in a dramatic way. They simply lose the thread. They
+stop seeing progress, they miss a week, then two, and one day they stop paying.
+It is quiet, and it is expensive --- because winning back a lost member costs far
+more than keeping a happy one.
+
+The gyms that grow today have found the answer: give members a reason to come
+back \emph{every day}. A clear plan in their pocket. Proof that they are getting
+stronger. A small community cheering them on. That is exactly what Forge puts in
+their hand --- with your gym's name on it.
+
+\begin{keybox}
+A member with a plan, visible progress, and a streak going does not cancel.
+That single idea runs through every screen of Forge.
+\end{keybox}
+
+%=====================================================================
+%  THE MEMBER APP
+%=====================================================================
+\section{What your members hold in their hand}
+{\color{softgray}\small\textbf{Available in your demo today.}}
+
+From the first tap, the app feels premium --- calm, clean, and easy for anyone
+to use, even someone who has never followed a workout plan before.
+
+\subsection{A membership that feels exclusive}
+The app opens on a smart ``Premium Membership'' home with an \textbf{Active}
+badge. It tells the member, every single day, that they belong to something
+special --- your gym.
+
+\subsection{A two-minute setup that builds everything}
+New members answer a few simple questions --- their goal, their experience, how
+many days they can train. In under two minutes, Forge builds them a complete
+\textbf{workout plan} and a complete \textbf{meal plan}, and even shows them
+\textit{why} that plan was chosen for them. No guesswork, no confusion.
+
+\subsection{Workouts with real coaching}
+Every workout lists the exact exercises, sets, reps, and weights for the day.
+Each exercise shows a \textbf{video}, step-by-step \textbf{instructions}, the
+\textbf{muscles} it works, and the \textbf{equipment} needed. Members can see
+today's session, browse the whole week, or hit \textbf{Record} to run the workout
+live with a timer, logging each set as they go.
+
+\subsection{The progress and streak system --- your retention engine}
+This is the heart of Forge. As members train, the app fills their progress rings,
+paints a colourful ``body map'' of the muscles they have worked, and grows their
+\textbf{streak} --- a count of every week they show up. Miss a week? A forgiving
+``shield'' protects the streak, so nobody feels punished and gives up. Members
+earn milestone badges, climb the gym \textbf{leaderboard}, and get gently pulled
+back the moment they slow down. It turns exercise into a game people do not want
+to lose.
+
+\subsection{Meals made for Pakistan}
+Forge builds a full day of \textbf{real, local food} --- the meals your members
+actually eat --- that still hit their calorie and protein targets. No strange
+diets, no ``four rotis for breakfast''. Members can see today's plan, track their
+macros on simple rings, and browse a library of \textbf{184 local foods} with
+full nutrition for each.
+
+\subsection{A community with your gym at the centre}
+Members cheer each other on, share progress photos and personal bests, and see a
+gym-wide feed. And \textbf{you} can post announcements straight to every member's
+phone --- ``the sauna has new facilities now,'' a class change, a special offer.
+It is a direct line to your members that no printed notice board can match.
+
+%=====================================================================
+%  THE TWO BRAINS
+%=====================================================================
+\section{The two ``brains'' that make Forge smart}
+
+Most gym apps just show a fixed list. Forge is different: two intelligent engines
+sit behind the friendly screens and do the thinking for every member. Here is
+what they do, in plain words --- with the technical detail set apart for anyone
+who wants to look under the hood.
+
+\subsection{The Weight \& Reps Engine}
+In simple terms: Forge tells each member \emph{exactly} how much to lift and how
+many reps to do --- and it gets smarter every session. When a member is ready for
+more, it adds weight. When they are struggling, it eases off. It even asks a
+member's ``best lift'' at the start so the very first workout is set at the right
+weight --- not too easy, not too heavy. The result is steady, safe progress that
+members can \emph{see}, which is exactly what keeps them training.
+
+\begin{techbox}
+\techlabel{Starting weight.} Forge estimates each member's one-rep max (e1RM)
+using a weight-dependent strength equation fitted on 300{,}000+ near-failure sets
+--- more consistent than the older Epley/Brzycki formulas, which it keeps only as
+cross-checks. If the member enters a known lift at sign-up, that value leads; if
+not, it falls back to reference-lift ratios, then a body-weight/age/experience
+seed table.\\[4pt]
+\techlabel{Honest reps.} Prescribed sets stop 1--3 reps short of failure by
+design, so the engine credits ``reps in reserve'' (\texttt{effectiveReps = reps +
+min(RIR,4)}) --- an 8 done with 2 in the tank is scored like a 10 --- keeping the
+strength estimate accurate instead of low-balling a disciplined lifter.\\[4pt]
+\techlabel{Two load models.} Heavy main lifts (reps $\le$ 6) progress on a
+percentage of Training Max ($\mathrm{TM}=0.9\times$ e1RM); everything else uses
+RIR-anchored working weights with double progression (add reps within a range,
+then add weight). Working weights are stored \emph{per exercise per rep-band}, so
+a 5-rep squat and a 20-rep squat never collide.\\[4pt]
+\techlabel{Loadable numbers.} Every weight is rounded in the member's own units
+(kg or lb) to something the plates in the gym can actually make --- never an
+impossible ``137.8~lb''. Sixteen programs collapse into five progression models
+(linear, double, reps$\rightarrow$sets$\rightarrow$weight, rep-goal, and training-max
+waves), with stalls and deloads handled automatically.
+\end{techbox}
+
+\subsection{The Meal Engine}
+In simple terms: Forge builds a day of real Pakistani meals that hit each
+member's calories and protein --- using portions people actually eat. It knows a
+roti is a roti and an egg is a whole egg, so it never hands anyone a silly plate.
+When a meal cannot reach the target with sensible portions, it grows the side
+dish or adds a snack rather than piling on one item. Honest, familiar, and easy
+to follow --- so members stick with it.
+
+\begin{techbox}
+\techlabel{Targets.} Daily calories come from the trusted Mifflin--St~Jeor
+formula (BMR) $\rightarrow$ a deliberately conservative activity multiplier
+(TDEE) $\rightarrow$ a goal adjustment (deficit or surplus, each capped at 25\%),
+with safety floors (1200~kcal female / 1500~kcal male). Protein follows ISSN
+guidance (1.6--2.2~g/kg, higher on a cut to protect muscle); fat is 25--28\% of
+calories; carbohydrate is the remainder. A fibre target of 14~g per 1000~kcal is
+included.\\[4pt]
+\techlabel{Realistic plates.} Every food carries a serving ``envelope'' in its
+own household unit --- \texttt{typical}, a realistic \texttt{max}, a lower
+breakfast cap, and a step size (whole eggs only; half a roti or half a cup of
+rice allowed). Roti caps at 3 per meal (2 at breakfast); rice at 2 cups; a
+biryani plate at 1.5.\\[4pt]
+\techlabel{Satiety guard.} A per-sitting mass cap
+(\texttt{clamp(600 + 3.5(kg$-$60) + goalBump, 450, 950)} grams; gravy counts at
+0.7$\times$) stops any single meal from becoming physically uncomfortable.\\[4pt]
+\techlabel{Overflow policy.} If sensible portions still fall short of a meal's
+calorie budget, Forge (1) grows the side or adds a second protein, then (2)
+pushes the surplus into a snack, and only then (3) accepts a small, honest miss
+--- it \emph{never} inflates a staple past its cap to hit a number. Across a
+2{,}000+ profile test sweep, realism violations dropped to zero while calories
+stayed within 90--118\% of target and protein was always met.
+\end{techbox}
+
+%=====================================================================
+%  16 PROGRAMS
+%=====================================================================
+\section{Sixteen ready-to-go programs, from day one}
+
+La~Forza starts with \textbf{16 complete training programs} already built in ---
+covering every member you have, from a nervous first-timer to a seasoned lifter,
+men and women, teens to over-40s. Each has a clear name and knows who it is for.
+The setup quiz matches every member to the right one automatically.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}p{3.4cm}p{7.2cm}cc@{}}
+\toprule
+\textbf{Program} & \textbf{Best for} & \textbf{Level} & \textbf{Days} \\
+\midrule
+Powerhouse       & Building real power and size            & Intermediate & 4 \\
+Kickstart        & A member's very first full-body plan     & Beginner     & 3 \\
+Strong Start     & Getting strong with simple 5$\times$5    & Beginner     & 3 \\
+Strength Engine  & Adding serious strength, 5$\times$5      & Intermediate & 3 \\
+PPL Kickoff      & An easy push / pull / legs start         & Beginner     & 3 \\
+Titan            & Advanced strength and size               & Advanced     & 4 \\
+Overdrive        & A five-day muscle builder                & Intermediate & 5 \\
+Full Throttle    & Six days of power and muscle             & Intermediate & 6 \\
+Maximus          & Mastering the big barbell lifts          & Intermediate & 4 \\
+Lean Kickstart   & Starting to burn fat, in 8 weeks         & Beginner     & 4 \\
+Meltdown         & Twelve focused weeks of fat burning      & Beginner     & 4 \\
+Inferno          & A high-burn five-day shred               & Intermediate & 5 \\
+Total Tone       & Toning and conditioning, most days       & Beginner     & 7 \\
+Prime Build      & Joint-friendly muscle for the over-40s   & Beginner     & 4 \\
+Sculpt \& Strong & Shape and strength, designed for women   & Intermediate & 6 \\
+Ageless Strong   & Lean and strong, for women over 40       & Beginner     & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Behind these programs sits a library of \textbf{180 exercises} --- each
+with clear instructions, the primary and secondary muscles it trains, the
+equipment it needs, and a video --- and \textbf{184 local food items} with full
+nutrition. This is not a demo shell; it is a real, stocked platform on day one.
+
+%=====================================================================
+%  OWNER CONTROL ROOM
+%=====================================================================
+\section{Your control room}
+{\color{softgray}\small\textbf{Included with your subscription.}}
+
+The app is what your members see. Behind it, you and your trainers get a private
+control room that runs the whole gym --- no spreadsheets, no guesswork.
+
+\begin{tcbraster}[raster columns=2,raster equal height,raster column skip=8pt,
+  raster left skip=0pt,raster right skip=0pt]
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=white,colframe=ink,
+  boxrule=0.8pt,borderline west={4pt}{0pt}{contourRed},
+  fonttitle=\bfseries\small,coltitle=ink,colbacktitle=white,
+  title={AVAILABLE IN YOUR DEMO TODAY},left=11pt,right=11pt,top=7pt,bottom=8pt,
+  fontupper=\small]
+The full member experience: membership home, the two-minute setup, workouts with
+video, the progress and streak system, the body map, meals, the community feed,
+and the leaderboard.
+\end{tcolorbox}
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=redwash,colframe=contourRed,
+  boxrule=0.8pt,borderline west={4pt}{0pt}{contourRed},
+  fonttitle=\bfseries\small,coltitle=contourRed,colbacktitle=redwash,
+  title={INCLUDED WITH YOUR SUBSCRIPTION},left=11pt,right=11pt,top=7pt,bottom=8pt,
+  fontupper=\small]
+Your owner dashboard, your trainers' app, and the ability to build custom plans
+for individual members --- all set up and branded for La~Forza before launch.
+\end{tcolorbox}
+\end{tcbraster}
+
+\subsection{The owner dashboard}
+From one screen you can:
+\begin{itemize}
+  \item \textbf{See every member and how active they are} --- who is training
+  hard, and who is going quiet.
+  \item \textbf{Spot members about to leave} before they cancel, so your team can
+  reach out while it still matters.
+  \item \textbf{Manage memberships and renewals} in one place.
+  \item \textbf{Read simple revenue reports} --- what is coming in, and the trend.
+  \item \textbf{Customise plans and exercises} for your gym's equipment and style.
+  \item \textbf{Add and manage your trainers'} accounts and access.
+\end{itemize}
+
+\subsection{The trainer app}
+Each of your trainers gets their own tools: their client list, the ability to
+build \textbf{custom workouts and meal plans} for any member, and a clear view of
+each client's progress. Your best coaching goes further, because it reaches every
+member's phone --- not just the hour they are on the floor.
+
+%=====================================================================
+%  VALUE / MONEY
+%=====================================================================
+\section{How this fills your gym and grows your income}
+
+Forge is not a cost --- it is a way to protect and grow the income you already
+have. Here is how it pays for itself.
+
+\subsection{It keeps members paying}
+A membership is only worth something while it is active. When members see steady
+progress and keep a streak alive, they renew without thinking about it. Even a
+small drop in monthly cancellations turns into steady, predictable income --- the
+same members paying, month after month, year after year.
+
+\subsection{Your members become your marketing}
+Every personal best, badge, and progress photo your members share is a quiet
+advertisement for La~Forza --- seen by exactly the kind of friends who might join.
+Word of mouth stops being luck and becomes a feature.
+
+\subsection{A premium experience lets you charge a premium price}
+A gym with its own polished app is simply worth more. It justifies a higher
+membership fee, supports paid personal-training add-ons, and makes La~Forza the
+obvious choice next to a gym that still runs on paper.
+
+\begin{keybox}
+Keep just a handful more members each month, and Forge pays for itself many times
+over --- everything after that is pure gain.
+\end{keybox}
+
+%=====================================================================
+%  PACKAGES + VIDEO
+%=====================================================================
+\section{What's included}
+
+Forge is delivered as a complete package, branded top to bottom for La~Forza:
+
+\begin{itemize}
+  \item \textbf{Your own landing page.} A professional web page for your gym ---
+  the front door that turns online visitors into walk-ins.
+  \item \textbf{Your member app on Android \emph{and} iPhone.} Published to both
+  the Google Play Store and the Apple App Store, under your gym's name.
+  \item \textbf{Your owner and trainer control room.} The full dashboard and
+  trainer tools described above.
+  \item \textbf{Optional: a Point-of-Sale (POS) add-on.} Sell memberships and
+  products and take payments through the same system, so your front desk and your
+  app speak to each other.
+\end{itemize}
+
+\noindent Pricing is tailored to your gym's size and the options you choose. Your
+Contour Systems representative will walk you through a simple, no-pressure quote.
+
+\subsection{We film your gym --- so every video is truly yours}
+Here is something no off-the-shelf app can offer. \textbf{Our team comes to
+La~Forza and films your equipment and exercises} with your own trainer or model.
+Your members then see \emph{your} machines and \emph{your} gym in every exercise
+video --- not a stranger's.
+
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=techgray,colframe=softgray!60,
+  boxrule=0.5pt,left=12pt,right=12pt,top=7pt,bottom=7pt,fontupper=\small]
+\textbf{Why this matters.} The videos in today's demo are professional
+placeholders we license only for showing the app. Your live app will use fresh
+videos filmed at La~Forza --- 100\% yours, fully owned, and instantly familiar to
+every member who trains on those exact machines. You provide a trainer or model;
+we bring the crew and handle the rest.
+\end{tcolorbox}
+
+%=====================================================================
+%  NEXT STEPS
+%=====================================================================
+\clearpage
+\section{What happens next}
+
+Getting La~Forza live is simple, and we handle the heavy lifting.
+
+\begin{enumerate}
+  \item \textbf{You say yes.} We agree on your package and sign a short, simple
+  agreement.
+  \item \textbf{We book your gym shoot.} You provide a trainer or model; we bring
+  the film crew and record all of your equipment and exercises --- usually a
+  single day on site.
+  \item \textbf{We brand everything for you.} Your logo, your colours, your
+  landing page, your app.
+  \item \textbf{We load your gym.} Your trainers, your members, and your plans go
+  into the system, ready to go.
+  \item \textbf{We launch.} Your app goes live on Android and iPhone, and we hand
+  you the keys to your owner dashboard.
+  \item \textbf{We train your team.} A short, friendly walkthrough for you and
+  your trainers --- no technical knowledge needed.
+\end{enumerate}
+
+\noindent From ``yes'' to a live app is typically around \textbf{three to four
+weeks}, depending mainly on when we can schedule your video shoot.
+
+\vspace{6pt}
+\begin{tcolorbox}[enhanced,sharp corners=all,colback=ink,colframe=ink,
+  coltitle=white,fonttitle=\bfseries,
+  title={READY TO SEE LA~FORZA ON EVERY MEMBER'S PHONE?},
+  left=14pt,right=14pt,top=10pt,bottom=12pt,fontupper=\color{white}]
+Let's book your full walkthrough and your gym shoot. Reach the Contour Systems
+team directly:\\[8pt]
+{\large\textbf{Phone:}\quad +44~7459~941603}\\[3pt]
+{\large\textbf{Email:}\quad \textcolor{white}{contact@contoursystems.co}}\\[8pt]
+{\color{softgray}\small Contour Systems --- makers of Forge. This proposal is
+prepared exclusively for La~Forza~Gym.}
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+{\color{softgray}\footnotesize
+\textbf{FORGE} by Contour Systems \quad\textcolor{contourRed}{$\bullet$}\quad
+Built to make your members stay.}
+\end{center}
+
+\end{document}

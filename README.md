@@ -1,56 +1,45 @@
-# Welcome to your Expo app 👋
+# Contour — Gym App (Expo / React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Pitch-ready, frontend-only build. No backend, no login: all engines run on-device
+and state persists locally. See `BACKEND_PLAN.md` for the Cloudflare Workers design
+that makes it real later.
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Run
 
 ```bash
-npm run reset-project
+npm install
+npx expo start          # scan the QR with Expo Go (Android/iOS)
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## What's inside
 
-### Other setup steps
+- **Engines** (`src/engines/`) — ported from the original temp folders, logic
+  unchanged and test-verified (15/15 workout tests, 61/61 meal assertions):
+  - `weight-rep-engine.js` + `prescription.js` — weights/reps per set, 5
+    progression models (M1–M5), warm-up ramps, cold-start seeding.
+  - `meal-engine.js` — BMR/TDEE targets, Pakistani-food day plans, swaps,
+    logging, Roman-Urdu search.
+  - `plan-picker.ts` — the 16-plan quiz scoring, keyed to enriched plan names.
+  - `streak.ts`, `body-metrics.ts`, `session-stats.ts` — streak weekly close +
+    shields, 7-day fractional-volume heat map, recovery model, MET calories.
+- **Data** (`src/data/`) — `plans.enriched.json` (16 plans + 180-exercise library
+  with video URLs), `food-db.json` (138 foods), extracted silhouette path JSON
+  (via `scripts/extract-silhouettes.mjs`), mock leaderboard/community.
+- **State** (`src/store/`) — zustand + AsyncStorage. Demo progress persists
+  between launches; Settings → *Reset demo data* replays fresh or re-seeded.
+  Onboarding can seed 4 weeks of engine-consistent history so every screen has
+  life in a pitch.
+- **Media** (`src/media/thumbnails.ts`) — first-frame thumbnails generated
+  on-device from exercise videos, cached to disk, pre-warmed for the active plan;
+  rows fall back to a neutral skeleton, never an empty box.
+- **Screens** (`src/app/`) — Membership hub → onboarding → 4 tabs
+  (Workouts / Body / Meals / Leaderboard) + record flow, exercise detail with
+  video, 16-plan switcher with per-plan progress, settings, all-exercises,
+  all-foods.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Notes
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Light theme, black & white with a single red accent (`src/theme/`).
+- Web (`npx expo start --web`) runs for quick checks; thumbnails and silhouette
+  region taps are native-only.
+# app-gymForge

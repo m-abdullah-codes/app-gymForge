@@ -1,0 +1,139 @@
+﻿id,name,category,meal_times,serving,serving_g,kcal,protein_g,carbs_g,fat_g,protein_source,tags
+1,"Roti / Chapati (ghar ki, medium)",Bread,"breakfast,lunch,dinner",1 roti,40,120,4,24,1,plant,staple
+2,Tandoori Roti,Bread,"lunch,dinner",1 roti,90,255,8,48,3,plant,staple
+3,Whole-wheat / Bran Roti,Bread,"breakfast,lunch,dinner",1 roti,40,110,4,22,1,plant,"staple,healthy"
+4,Naan (plain),Bread,"lunch,dinner",1 naan,120,320,10,56,6,plant,staple
+5,Roghni Naan,Bread,"lunch,dinner",1 naan,130,380,10,58,12,plant,
+6,"Paratha (plain, ghee)",Bread,breakfast,1 paratha,100,330,6,38,17,dairy,fried
+7,Aloo Paratha,Bread,breakfast,1 paratha,140,350,7,50,13,plant,fried
+8,Anda Paratha,Bread,breakfast,1 paratha,160,420,14,40,22,egg,fried
+9,Puri,Bread,breakfast,1 puri,40,140,2,15,8,plant,fried
+10,Kulcha,Bread,"breakfast,lunch",1 kulcha,100,270,8,50,4,plant,
+11,Double Roti (white bread),Bread,"breakfast,snack",1 slice,25,70,2,13,1,plant,
+12,Brown Bread,Bread,"breakfast,snack",1 slice,25,70,3,12,1,plant,healthy
+13,White Rice (boiled),Rice,"lunch,dinner",1 cup,160,205,4,45,1,plant,staple
+14,Brown Rice (boiled),Rice,"lunch,dinner",1 cup,160,215,5,45,2,plant,"staple,healthy"
+15,Chicken Biryani,Rice,"lunch,dinner",1 plate,350,450,24,52,16,chicken,high_protein
+16,Beef Biryani,Rice,"lunch,dinner",1 plate,350,480,25,50,19,beef,high_protein
+17,Chicken Pulao,Rice,"lunch,dinner",1 plate,300,400,22,48,13,chicken,high_protein
+18,Mutton Pulao,Rice,"lunch,dinner",1 plate,320,470,24,48,19,mutton,high_protein
+19,Daal Chawal,Rice,"lunch,dinner",1 plate,350,380,13,62,8,plant,veg
+20,Khichdi,Rice,"lunch,dinner",1 plate,300,300,10,50,6,plant,veg
+21,Egg Fried Rice,Rice,"lunch,dinner",1 plate,300,420,14,55,15,egg,
+22,Zarda (sweet rice),Rice,snack,1 katori,150,320,4,55,9,plant,sweet
+23,Chicken Karahi,Salan,"lunch,dinner",1 serving (2 pcs + gravy),250,380,30,8,25,chicken,high_protein
+24,Mutton Karahi,Salan,"lunch,dinner",1 serving,250,450,28,7,34,mutton,high_protein
+25,Chicken Korma,Salan,"lunch,dinner",1 katori,250,400,26,10,28,chicken,high_protein
+26,Chicken Handi (boneless),Salan,"lunch,dinner",1 serving,250,420,30,8,29,chicken,high_protein
+27,Beef Nihari,Salan,"breakfast,lunch,dinner",1 bowl,300,450,28,12,32,beef,high_protein
+28,Haleem,Salan,"lunch,dinner",1 bowl,250,350,22,30,15,beef,high_protein
+29,Paya,Salan,"breakfast,lunch",1 bowl,300,350,25,6,25,mutton,high_protein
+30,Aloo Gosht,Salan,"lunch,dinner",1 katori,250,300,18,15,18,mutton,high_protein
+31,Beef Keema,Salan,"lunch,dinner",1 katori,150,280,22,6,18,beef,high_protein
+32,Kofta Curry,Salan,"lunch,dinner",2 koftay + gravy,200,330,20,10,23,beef,high_protein
+33,Fish Curry,Salan,"lunch,dinner",1 serving,200,280,24,8,16,fish,high_protein
+34,Palak Gosht,Salan,"lunch,dinner",1 katori,250,320,22,9,21,mutton,high_protein
+35,Karela Gosht,Salan,"lunch,dinner",1 katori,250,290,20,10,19,mutton,high_protein
+36,Chicken Jalfrezi,Salan,"lunch,dinner",1 serving,250,320,28,12,17,chicken,high_protein
+37,Butter Chicken,Salan,"lunch,dinner",1 serving,250,430,26,12,30,chicken,high_protein
+38,Chicken Shashlik (with gravy),Salan,"lunch,dinner",1 serving,300,350,30,18,16,chicken,high_protein
+39,Daal Chana,Daal/Sabzi,"lunch,dinner",1 katori,150,180,10,25,5,plant,veg
+40,Daal Maash,Daal/Sabzi,"lunch,dinner",1 katori,150,190,11,26,5,plant,veg
+41,Daal Masoor,Daal/Sabzi,"lunch,dinner",1 katori,150,170,10,24,4,plant,veg
+42,Daal Moong,Daal/Sabzi,"lunch,dinner",1 katori,150,160,10,24,3,plant,veg
+43,Lobia (black-eyed peas),Daal/Sabzi,"lunch,dinner",1 katori,150,190,11,28,4,plant,veg
+44,Cholay / Chana Masala,Daal/Sabzi,"breakfast,lunch,dinner",1 katori,150,210,10,30,6,plant,veg
+45,Kala Chana (boiled),Daal/Sabzi,snack,1 cup,160,220,12,35,4,plant,"veg,healthy"
+46,Aloo Bhujia (sabzi),Daal/Sabzi,"lunch,dinner",1 katori,200,180,3,25,8,plant,veg
+47,Bhindi Masala,Daal/Sabzi,"lunch,dinner",1 katori,200,150,3,12,10,plant,veg
+48,Baingan Bharta,Daal/Sabzi,"lunch,dinner",1 katori,200,140,3,12,9,plant,veg
+49,Mixed Sabzi,Daal/Sabzi,"lunch,dinner",1 katori,200,130,4,15,6,plant,"veg,healthy"
+50,Sarson ka Saag,Daal/Sabzi,"lunch,dinner",1 katori,200,160,5,10,11,plant,veg
+51,Kaddu Sabzi,Daal/Sabzi,"lunch,dinner",1 katori,200,110,2,14,5,plant,veg
+52,Palak Paneer,Daal/Sabzi,"lunch,dinner",1 katori,200,280,12,10,22,dairy,veg
+53,Chicken Tikka (leg quarter),BBQ/Protein,"lunch,dinner",1 piece,200,300,35,3,17,chicken,high_protein
+54,"Chicken Boti (boneless, grilled)",BBQ/Protein,"lunch,dinner",6 pieces,150,280,34,4,14,chicken,high_protein
+55,Chicken Malai Boti,BBQ/Protein,"lunch,dinner",6 pieces,150,330,32,5,20,chicken,high_protein
+56,Beef Seekh Kabab,BBQ/Protein,"lunch,dinner",2 kabab,120,280,18,6,20,beef,high_protein
+57,Chicken Seekh Kabab,BBQ/Protein,"lunch,dinner",2 kabab,120,220,20,5,13,chicken,high_protein
+58,Chapli Kabab,BBQ/Protein,"lunch,dinner",1 kabab,120,350,16,10,27,beef,"fried,high_protein"
+59,Shami Kabab,BBQ/Protein,"breakfast,lunch,dinner,snack",1 kabab,60,140,9,8,8,beef,
+60,Grilled Fish (tandoori),BBQ/Protein,"lunch,dinner",1 fillet,200,320,40,4,15,fish,"healthy,high_protein"
+61,Fried Fish (Lahori),BBQ/Protein,"lunch,dinner",1 serving,200,420,35,15,24,fish,"fried,high_protein"
+62,Chargha,BBQ/Protein,"lunch,dinner",1 quarter,250,350,38,2,21,chicken,high_protein
+63,Grilled Chicken Breast (plain),BBQ/Protein,"lunch,dinner",1 breast,150,240,45,0,6,chicken,"healthy,high_protein"
+64,Boiled Chicken Breast,BBQ/Protein,"lunch,dinner",1 breast,150,230,43,0,5,chicken,"healthy,high_protein"
+65,Beef Steak,BBQ/Protein,"lunch,dinner",1 steak,200,400,50,0,21,beef,high_protein
+66,Mutton Chops,BBQ/Protein,"lunch,dinner",2 chops,150,300,24,1,22,mutton,high_protein
+67,Tuna (canned in water),BBQ/Protein,"lunch,dinner,snack",1 can,120,120,26,0,1,fish,"healthy,high_protein"
+68,Boiled Egg,Eggs/Dairy,"breakfast,snack",1 egg,50,70,6,1,5,egg,healthy
+69,Fried Egg,Eggs/Dairy,breakfast,1 egg,55,100,6,1,8,egg,
+70,Omelette (2 eggs),Eggs/Dairy,breakfast,1 omelette,120,220,13,2,17,egg,
+71,Anda Bhurji (2 eggs),Eggs/Dairy,breakfast,1 serving,130,240,13,4,18,egg,
+72,Egg Whites,Eggs/Dairy,"breakfast,snack",4 whites,130,68,14,1,0,egg,healthy
+73,Doodh (full-fat milk),Eggs/Dairy,"breakfast,snack",1 glass (250ml),250,150,8,12,8,dairy,
+74,Doodh (skimmed milk),Eggs/Dairy,"breakfast,snack",1 glass (250ml),250,90,9,12,1,dairy,healthy
+75,Dahi,Eggs/Dairy,"breakfast,lunch,dinner",1 katori,150,90,5,7,5,dairy,
+76,Greek Yogurt,Eggs/Dairy,"breakfast,snack",1 cup,170,100,17,6,1,dairy,"healthy,high_protein"
+77,Paneer,Eggs/Dairy,"breakfast,lunch,dinner",50 g,50,130,9,2,10,dairy,veg
+78,Cheese Slice,Eggs/Dairy,"breakfast,snack",1 slice,20,60,4,1,5,dairy,
+79,Desi Ghee,Eggs/Dairy,"breakfast,lunch,dinner",1 tbsp,14,120,0,0,14,dairy,
+80,Butter,Eggs/Dairy,breakfast,1 tsp,5,35,0,0,4,dairy,
+81,Lassi (meethi),Eggs/Dairy,breakfast,1 glass,300,220,6,35,6,dairy,sweet
+82,Lassi (namkeen),Eggs/Dairy,"breakfast,lunch",1 glass,300,100,5,8,5,dairy,
+83,Halwa Puri Chana (full plate),Breakfast,breakfast,2 puri + halwa + chana,350,700,12,85,35,plant,"fried,sweet"
+84,Oats (cooked in water),Breakfast,breakfast,1 bowl,240,150,5,27,3,plant,healthy
+85,Oats with Milk,Breakfast,breakfast,1 bowl,300,250,11,35,7,dairy,healthy
+86,Cornflakes with Milk,Breakfast,breakfast,1 bowl,250,220,8,40,4,dairy,
+87,Samosa (aloo),Snack,snack,1 samosa,60,150,3,17,8,plant,fried
+88,Samosa (chicken),Snack,snack,1 samosa,60,160,6,15,9,chicken,fried
+89,Pakora,Snack,snack,1 plate,100,280,7,25,17,plant,fried
+90,Chicken Paratha Roll,Snack,"lunch,dinner,snack",1 roll,200,400,18,38,20,chicken,"fried,high_protein"
+91,Chicken Shawarma,Snack,"lunch,dinner,snack",1 shawarma,180,350,20,35,14,chicken,high_protein
+92,Bun Kabab,Snack,"lunch,snack",1 bun kabab,180,380,14,45,16,beef,fried
+93,Dahi Bhalla,Snack,snack,1 plate,200,250,8,30,11,dairy,
+94,Chana Chaat,Snack,snack,1 plate,200,220,9,32,6,plant,"veg,healthy"
+95,Fruit Chaat,Snack,snack,1 katori,150,130,2,30,1,plant,"veg,healthy"
+96,Gol Gappay,Snack,snack,6 pcs + pani,120,180,3,30,5,plant,fried
+97,French Fries,Snack,snack,1 medium serving,115,340,4,44,16,plant,fried
+98,Chips (packet),Snack,snack,1 small packet,30,160,2,15,10,plant,fried
+99,Nimco Mix,Snack,snack,1 handful,30,160,4,13,10,plant,fried
+100,Plain Biscuits (Marie-type),Snack,snack,2 biscuits,14,60,1,10,2,plant,
+101,Rusk,Snack,snack,1 rusk,10,45,1,8,1,plant,
+102,Almonds,Snack,snack,10 almonds,12,70,3,3,6,plant,healthy
+103,Roasted Peanuts,Snack,snack,1 handful,30,170,7,5,14,plant,healthy
+104,Peanut Butter,Snack,"breakfast,snack",1 tbsp,16,95,4,3,8,dairy,healthy
+105,Khajoor (dates),Snack,snack,2 dates,16,45,0,12,0,plant,healthy
+106,Gulab Jamun,Sweet,snack,1 piece,40,150,2,20,7,dairy,"sweet,fried"
+107,Jalebi,Sweet,snack,2 pieces,60,210,1,33,8,plant,"sweet,fried"
+108,Kheer,Sweet,snack,1 katori,150,250,6,35,9,dairy,sweet
+109,Sooji ka Halwa,Sweet,"breakfast,snack",1 katori,100,300,4,40,14,plant,sweet
+110,Gajar ka Halwa,Sweet,snack,1 katori,120,280,5,35,14,dairy,sweet
+111,Ras Malai,Sweet,snack,1 piece,80,180,5,20,9,dairy,sweet
+112,Barfi,Sweet,snack,1 piece,30,120,2,15,6,dairy,sweet
+113,Kulfi,Sweet,snack,1 kulfi,100,200,4,22,11,dairy,sweet
+114,"Chai (doodh patti, with sugar)",Drink,"breakfast,snack",1 cup,200,120,3,14,6,dairy,sweet
+115,"Chai (regular, 1 tsp sugar)",Drink,"breakfast,snack",1 cup,200,60,2,8,3,dairy,
+116,Green Tea (no sugar),Drink,snack,1 cup,200,2,0,0,0,plant,healthy
+117,Soft Drink,Drink,snack,1 can (330ml),330,140,0,35,0,plant,sweet
+118,Fresh Orange Juice,Drink,"breakfast,snack",1 glass,250,110,2,26,0,plant,
+119,Sugarcane Juice (roh),Drink,snack,1 glass,250,180,0,45,0,plant,sweet
+120,Shikanjabeen,Drink,snack,1 glass,250,90,0,23,0,plant,sweet
+121,Mango Shake,Drink,snack,1 glass,300,280,6,45,9,dairy,sweet
+122,Rooh Afza (with water),Drink,snack,1 glass,250,100,0,25,0,plant,sweet
+123,Whey Protein (1 scoop in water),Drink,"breakfast,snack",1 scoop,35,120,24,3,2,dairy,"healthy,high_protein"
+124,Banana (kela),Fruit,"breakfast,snack",1 medium,118,105,1,27,0,plant,healthy
+125,Apple (saib),Fruit,snack,1 medium,180,95,1,25,0,plant,healthy
+126,Mango (aam),Fruit,snack,1 cup sliced,165,100,1,25,1,plant,healthy
+127,Orange (kinnow),Fruit,snack,1 medium,130,62,1,15,0,plant,healthy
+128,Guava (amrood),Fruit,snack,1 medium,100,68,3,14,1,plant,healthy
+129,Watermelon (tarbooz),Fruit,snack,1 cup,150,46,1,11,0,plant,healthy
+130,Kachumber Salad,Fruit,"lunch,dinner",1 plate,150,40,2,8,0,plant,"veg,healthy"
+131,Murgh Cholay,Salan,"breakfast,lunch",1 katori,250,280,22,22,12,chicken,high_protein
+132,Vegetable Omelette (2 eggs),Eggs/Dairy,breakfast,1 omelette,150,230,14,6,17,egg,healthy
+133,Grilled Chicken Sandwich (brown bread),Snack,"breakfast,lunch,snack",1 sandwich,180,320,28,34,8,chicken,"healthy,high_protein"
+134,Grilled Chicken Salad,BBQ/Protein,"lunch,dinner",1 plate,250,280,32,10,12,chicken,"healthy,high_protein"
+135,Chicken Corn Soup,Snack,"dinner,snack",1 bowl,250,160,12,20,4,chicken,healthy
+136,Chicken Yakhni (clear soup),Snack,"dinner,snack",1 cup,250,80,10,2,3,chicken,healthy
+137,Raita,Daal/Sabzi,"lunch,dinner",1 katori,100,60,3,5,3,dairy,"veg,healthy"
+138,Sattu Drink,Drink,"breakfast,snack",1 glass,250,180,7,30,3,plant,"veg,healthy"

@@ -5,9 +5,14 @@ node_modules/
 
 # Expo
 .expo/
+.expo-export-test/
+.expo-export-test-build/
 dist/
 web-build/
 expo-env.d.ts
+
+# Local tooling
+.claude/
 
 # Native
 .kotlin/

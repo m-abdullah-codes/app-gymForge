@@ -1,0 +1,14 @@
+{
+  "name": "meals-algorithm",
+  "version": "2.0.0",
+  "description": "Realistic Pakistani-food meal planning engine (v2) — research deliverable.",
+  "type": "module",
+  "private": true,
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "scripts": {
+    "build-db": "python3 build-food-db.py",
+    "test": "node --test",
+    "audit-v1": "node ../01-source-audit/repro-sweep.mjs"
+  }
+}

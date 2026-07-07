@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workout Engine — Demo</title>
+<style>
+  :root{--bg:#0f1320;--card:#1a2032;--card2:#212a44;--accent:#4f8cff;--accent2:#2f5496;--text:#e8edf6;--muted:#9aa6bd;--line:#2a3350;--good:#37c98b;--warn:#f5b955;--bad:#ff6b6b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:linear-gradient(160deg,#0f1320,#131a2e);color:var(--text);min-height:100vh}
+  .wrap{max-width:860px;margin:0 auto;padding:20px 18px 60px}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+  .brand{font-weight:700;font-size:18px;letter-spacing:.3px}
+  .brand small{color:var(--muted);font-weight:500;font-size:12px;display:block;letter-spacing:.4px;text-transform:uppercase}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 16px 40px rgba(0,0,0,.35);margin-bottom:16px}
+  h1{font-size:24px;margin:0 0 6px;line-height:1.25}
+  h2{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin:0 0 12px}
+  h3{font-size:17px;margin:0 0 4px}
+  p.sub{color:var(--muted);font-size:14px;margin:0 0 16px;line-height:1.5}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .col{flex:1;min-width:150px}
+  label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
+  input,select{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:11px 12px;font-size:15px}
+  input:focus,select:focus{outline:none;border-color:var(--accent)}
+  .field{margin-bottom:14px}
+  button{border:none;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit}
+  .btn{background:var(--accent);color:#fff}
+  .btn:disabled{opacity:.4;cursor:not-allowed}
+  .ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .ghost:hover{border-color:var(--accent);color:var(--text)}
+  .good{background:var(--good);color:#06281b}
+  .sm{padding:7px 12px;font-size:13px;border-radius:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  .chip{background:var(--card2);border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:12px}
+  .chip.mod{border-color:var(--good);color:#bff0d8}
+  .chip.tag{border-color:var(--accent2);color:#bcd2ff}
+  .opts{display:grid;gap:10px}
+  .opt{display:flex;align-items:center;gap:12px;padding:13px 15px;background:var(--card2);border:1px solid var(--line);border-radius:11px;cursor:pointer;font-size:15px;transition:.15s}
+  .opt:hover{border-color:var(--accent)}
+  .opt.sel{border-color:var(--accent);background:#26375f;box-shadow:0 0 0 2px rgba(79,140,255,.22) inset}
+  .opt .k{width:24px;height:24px;flex:none;border-radius:6px;background:#2f3a5c;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
+  .bar{height:6px;background:#212a44;border-radius:99px;overflow:hidden;margin-bottom:18px}
+  .bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7bb0ff);transition:width .3s}
+  .nav{display:flex;justify-content:space-between;margin-top:20px;gap:12px}
+  .weeks{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px}
+  .week{flex:none;padding:8px 14px;border-radius:9px;background:var(--card2);border:1px solid var(--line);cursor:pointer;font-size:14px;font-weight:600}
+  .week.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .day{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  .day>.dhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 15px;background:var(--card2);cursor:pointer}
+  .day .dhead .nm{font-weight:600}
+  .day .dbody{padding:6px 15px 14px}
+  .ex{padding:10px 0;border-bottom:1px dashed var(--line)}
+  .ex:last-child{border-bottom:none}
+  .ex .eh{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .ex .en{font-weight:600;font-size:15px}
+  .ex .role{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+  .setline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:7px 0;font-size:14px}
+  .setline .pill{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:5px 9px;min-width:84px;text-align:center}
+  .setline.wu .pill{opacity:.6}
+  .setline .wt{font-weight:700}
+  .setdone{color:var(--good)}
+  .mini{font-size:12px;color:var(--muted)}
+  .fb{display:flex;gap:6px;flex-wrap:wrap}
+  .fb button{padding:6px 10px;font-size:12px;border-radius:8px;background:var(--card2);border:1px solid var(--line);color:var(--text);font-weight:600}
+  .fb button.easy.on{background:var(--good);color:#06281b;border-color:var(--good)}
+  .fb button.good.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .fb button.hard.on{background:var(--warn);color:#3a2a06;border-color:var(--warn)}
+  .fb button.failed.on{background:var(--bad);color:#3a0606;border-color:var(--bad)}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#0c1322;border:1px solid var(--accent);color:var(--text);padding:12px 18px;border-radius:12px;font-size:14px;box-shadow:0 12px 30px rgba(0,0,0,.5);z-index:50;max-width:90%}
+  .note{background:#161d30;border:1px solid var(--line);border-radius:11px;padding:12px 14px;font-size:13px;color:var(--muted);margin:10px 0}
+  .note.warn{border-color:var(--warn);color:#f3d8a6}
+  .note.good{border-color:var(--good);color:#bff0d8}
+  .repin{width:60px;text-align:center;padding:7px}
+  .timer{font-variant-numeric:tabular-nums;font-weight:700}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  table.kv{width:100%;font-size:13px;border-collapse:collapse}
+  table.kv td{padding:3px 0;color:var(--muted)}
+  table.kv td:last-child{text-align:right;color:var(--text)}
+  .hide{display:none}
+  a{color:var(--accent)}
+  .preview{margin-top:5px;display:flex;flex-wrap:wrap;gap:3px 7px;align-items:center;font-size:12px}
+  .pv{color:var(--muted);white-space:nowrap} .pv b{color:var(--text);font-weight:700} .dot{color:var(--line)}
+  .hint{margin:2px 0 10px;color:var(--muted)}
+  .upnext{color:var(--good);font-weight:700}
+  .ex-vid{margin:8px 0 10px;border-radius:10px;overflow:hidden;background:#0c101c;border:1px solid var(--line);max-width:420px}
+  .ex-vid video{display:block;width:100%;height:auto;vertical-align:top;background:#000}
+  .ex-vid.compact{max-width:280px;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Workout Engine <small>weight &amp; rep assignment demo</small></div>
+    <div id="topActions"></div>
+  </div>
+  <div id="app"></div>
+</div>
+<div id="toast"></div>
+<script>
+/*__ENGINE__*/
+/*__DATA__*/
+/*__APPUI__*/
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "weight-reps-engine",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weight × reps prescription + progression engine (v2) for the gym app. Dependency-free ES modules; types in index.d.ts.",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "scripts": {
+    "enrich": "node enrich-plans-v2.mjs",
+    "test": "node --test engine.test.mjs"
+  }
+}

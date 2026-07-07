@@ -1,0 +1,178 @@
+{
+  "dumbbell-incline-bench-press": {
+    "slug": "dumbbell-incline-bench-press",
+    "h1": "How to do a Dumbbell Incline Bench Press",
+    "p": [
+      "Chest"
+    ],
+    "s": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "e": [
+      "Dumbbells"
+    ],
+    "vr": [
+      {
+        "slug": "barbell-incline-bench-press",
+        "name": "Barbell Incline Bench Press"
+      },
+      {
+        "slug": "dumbbell-bench-press",
+        "name": "Dumbbell Bench Press"
+      },
+      {
+        "slug": "hammerstrength-incline-chest-press",
+        "name": "Hammerstrength Incline Chest Press"
+      },
+      {
+        "slug": "smith-machine-incline-bench-press",
+        "name": "Smith Machine Incline Bench Press"
+      },
+      {
+        "slug": "barbell-bench-press",
+        "name": "Barbell Bench Press"
+      },
+      {
+        "slug": "machine-fly",
+        "name": "Machine Fly"
+      }
+    ]
+  },
+  "dumbbell-incline-fly": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-incline-fly\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-incline-fly"
+  },
+  "machine-shoulder-press": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/machine-shoulder-press\", waiting until \"networkidle\"\n",
+    "slug": "machine-shoulder-press"
+  },
+  "dumbbell-lateral-raise": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-lateral-raise\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-lateral-raise"
+  },
+  "seated-tricep-press": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/seated-tricep-press\", waiting until \"networkidle\"\n",
+    "slug": "seated-tricep-press"
+  },
+  "cable-rope-tricep-extension": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/cable-rope-tricep-extension\", waiting until \"networkidle\"\n",
+    "slug": "cable-rope-tricep-extension"
+  },
+  "back-squat": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/back-squat\", waiting until \"networkidle\"\n",
+    "slug": "back-squat"
+  },
+  "leg-press": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/leg-press\", waiting until \"networkidle\"\n",
+    "slug": "leg-press"
+  },
+  "leg-extension": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/leg-extension\", waiting until \"networkidle\"\n",
+    "slug": "leg-extension"
+  },
+  "romanian-deadlift": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/romanian-deadlift\", waiting until \"networkidle\"\n",
+    "slug": "romanian-deadlift"
+  },
+  "lying-hamstrings-curl": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/lying-hamstrings-curl\", waiting until \"networkidle\"\n",
+    "slug": "lying-hamstrings-curl"
+  },
+  "calf-raise": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/calf-raise\", waiting until \"networkidle\"\n",
+    "slug": "calf-raise"
+  },
+  "deadlift": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/deadlift\", waiting until \"networkidle\"\n",
+    "slug": "deadlift"
+  },
+  "dumbbell-row": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-row\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-row"
+  },
+  "wide-grip-lat-pulldown": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/wide-grip-lat-pulldown\", waiting until \"networkidle\"\n",
+    "slug": "wide-grip-lat-pulldown"
+  },
+  "dumbbell-rear-delt-raise": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-rear-delt-raise\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-rear-delt-raise"
+  },
+  "dumbbell-shrug": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-shrug\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-shrug"
+  },
+  "preacher-curl": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/preacher-curl\", waiting until \"networkidle\"\n",
+    "slug": "preacher-curl"
+  },
+  "cable-bicep-curl": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/cable-bicep-curl\", waiting until \"networkidle\"\n",
+    "slug": "cable-bicep-curl"
+  },
+  "box-squat": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/box-squat\", waiting until \"networkidle\"\n",
+    "slug": "box-squat"
+  },
+  "standing-leg-curl": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/standing-leg-curl\", waiting until \"networkidle\"\n",
+    "slug": "standing-leg-curl"
+  },
+  "seated-machine-calf-press": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/seated-machine-calf-press\", waiting until \"networkidle\"\n",
+    "slug": "seated-machine-calf-press"
+  },
+  "dumbbell-bench-press": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-bench-press\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-bench-press"
+  },
+  "dumbbell-front-raise": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/dumbbell-front-raise\", waiting until \"networkidle\"\n",
+    "slug": "dumbbell-front-raise"
+  },
+  "reverse-grip-tricep-pushdown": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/reverse-grip-tricep-pushdown\", waiting until \"networkidle\"\n",
+    "slug": "reverse-grip-tricep-pushdown"
+  },
+  "machine-row": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/machine-row\", waiting until \"networkidle\"\n",
+    "slug": "machine-row"
+  },
+  "cable-face-pull": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/cable-face-pull\", waiting until \"networkidle\"\n",
+    "slug": "cable-face-pull"
+  },
+  "hammer-curls": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/hammer-curls\", waiting until \"networkidle\"\n",
+    "slug": "hammer-curls"
+  },
+  "oblique-crunch": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/oblique-crunch\", waiting until \"networkidle\"\n",
+    "slug": "oblique-crunch"
+  },
+  "leg-raise": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/leg-raise\", waiting until \"networkidle\"\n",
+    "slug": "leg-raise"
+  },
+  "one-arm-dumbbell-row": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/one-arm-dumbbell-row\", waiting until \"networkidle\"\n",
+    "slug": "one-arm-dumbbell-row"
+  },
+  "single-leg-curl": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/single-leg-curl\", waiting until \"networkidle\"\n",
+    "slug": "single-leg-curl"
+  },
+  "seated-cable-row": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/seated-cable-row\", waiting until \"networkidle\"\n",
+    "slug": "seated-cable-row"
+  },
+  "reverse-grip-cable-tricep-extension": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/reverse-grip-cable-tricep-extension\", waiting until \"networkidle\"\n",
+    "slug": "reverse-grip-cable-tricep-extension"
+  },
+  "cable-tricep-pushdown": {
+    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fitbod.me/exercises/cable-tricep-pushdown\", waiting until \"networkidle\"\n",
+    "slug": "cable-tricep-pushdown"
+  }
+}

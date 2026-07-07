@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Your Workout Plan</title>
+<style>
+  :root{--bg:#0f1320;--card:#1a2032;--accent:#4f8cff;--accent2:#2f5496;--text:#e8edf6;--muted:#9aa6bd;--line:#2a3350;--good:#37c98b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:linear-gradient(160deg,#0f1320,#131a2e);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .app{width:100%;max-width:640px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 28px 24px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .bar{height:6px;background:#212a44;border-radius:99px;overflow:hidden;margin-bottom:22px}
+  .bar > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#7bb0ff);transition:width .3s}
+  h1{font-size:15px;letter-spacing:.5px;color:var(--muted);text-transform:uppercase;margin:0 0 6px}
+  .q{font-size:22px;font-weight:600;margin:0 0 20px;line-height:1.3}
+  .opts{display:grid;gap:10px}
+  .opt{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#212a44;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:16px;transition:.15s}
+  .opt:hover{border-color:var(--accent);background:#26314f}
+  .opt.sel{border-color:var(--accent);background:#26375f;box-shadow:0 0 0 2px rgba(79,140,255,.25) inset}
+  .opt .k{width:26px;height:26px;flex:none;border-radius:7px;background:#2f3a5c;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted)}
+  .nav{display:flex;justify-content:space-between;margin-top:24px;gap:12px}
+  button.btn{border:none;border-radius:10px;padding:12px 22px;font-size:15px;font-weight:600;cursor:pointer}
+  .back{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .next{background:var(--accent);color:#fff}
+  .next:disabled{opacity:.4;cursor:not-allowed}
+  /* result */
+  .result h2{font-size:14px;color:var(--good);text-transform:uppercase;letter-spacing:1px;margin:0 0 6px}
+  .plan{font-size:26px;font-weight:700;margin:0 0 6px;line-height:1.25}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .chip{background:#212a44;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;color:var(--text)}
+  .chip.mod{border-color:var(--good);color:#bff0d8}
+  a.cta{display:inline-block;background:var(--good);color:#06281b;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;margin-top:4px}
+  .why{background:#161d30;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted);margin:18px 0 4px}
+  .why b{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+
+<script>
+// ---------------- PLAN LIBRARY (same data/logic as the spreadsheet) ----------------
+const PLANS = [
+ {name:"M&S Full Body Workout Routine", url:"https://www.muscleandstrength.com/workouts/muscle-strength-full-body-workout-routine", goals:["muscle","fitness","stronger"], days:[2,3], levels:["beginner","intermediate"], splits:["Full Body"], gender:"any", cardio:false, rank:2, adult:false},
+ {name:"Jason Blaha ICF 5x5 (Novice)", url:"https://www.muscleandstrength.com/workouts/jason-blaha-ice-cream-fitness-5x5-novice-workout", goals:["stronger","muscle","powerlifting"], days:[2,3], levels:["beginner"], splits:["Full Body"], gender:"any", cardio:false, rank:3, adult:false},
+ {name:"Bill Starr 5x5 (Intermediate)", url:"https://www.muscleandstrength.com/workouts/bill-starr-5x5-linear-version-intermediate-lifters.html", goals:["stronger","muscle","powerlifting"], days:[3], levels:["intermediate","advanced"], splits:["Full Body"], gender:"any", cardio:false, rank:4, adult:false},
+ {name:"PHUL (Power Hypertrophy Upper Lower)", url:"https://www.muscleandstrength.com/workouts/phul-workout", goals:["muscle","stronger"], days:[4], levels:["intermediate"], splits:["Upper/Lower"], gender:"any", cardio:false, rank:1, adult:false},
+ {name:"SHUL (Strength Hypertrophy Upper Lower)", url:"https://www.muscleandstrength.com/workouts/shul-workout", goals:["muscle","stronger"], days:[4], levels:["advanced"], splits:["Upper/Lower"], gender:"any", cardio:false, rank:6, adult:false},
+ {name:"3 Day PPL for Beginners", url:"https://www.muscleandstrength.com/workouts/3-day-PPL-workout-for-beginners", goals:["muscle","fitness"], days:[3], levels:["beginner"], splits:["Push/Pull/Legs"], gender:"any", cardio:false, rank:5, adult:false},
+ {name:"5 Day Push/Pull/Legs Cycle", url:"https://www.muscleandstrength.com/workouts/5-day-push-pull-legs-workout-program-cycle", goals:["muscle"], days:[5], levels:["intermediate"], splits:["Push/Pull/Legs"], gender:"any", cardio:false, rank:7, adult:false},
+ {name:"6 Day PPL Powerbuilding", url:"https://www.muscleandstrength.com/workouts/6-day-powerbuilding-split-meal-plan", goals:["muscle","stronger"], days:[6], levels:["intermediate","advanced"], splits:["Push/Pull/Legs"], gender:"any", cardio:false, rank:8, adult:false},
+ {name:"Jim Wendler 5/3/1", url:"https://www.muscleandstrength.com/workouts/hardcore-look-at-jim-wendlers-5-3-1-powerlifting-system.html", goals:["powerlifting","stronger"], days:[3,4], levels:["intermediate","advanced"], splits:["5/3/1","Upper/Lower","Full Body"], gender:"any", cardio:false, rank:9, adult:false},
+ {name:"8 Week Fat Loss for Beginners", url:"https://www.muscleandstrength.com/workouts/beginner-fat-loss-workout", goals:["lean","reduce","fitness"], days:[2,3,4], levels:["beginner"], splits:["Upper/Lower"], gender:"any", cardio:true, rank:10, adult:false},
+ {name:"12 Week Fat Destroyer", url:"https://www.muscleandstrength.com/workouts/12-week-fat-destroyer", goals:["lean","reduce"], days:[4,5], levels:["intermediate"], splits:["Upper/Lower","Push/Pull/Legs"], gender:"any", cardio:true, rank:11, adult:false},
+ {name:"Fat Loss Inferno (5 Day)", url:"https://www.muscleandstrength.com/workouts/fat-loss-inferno-5-day-workout", goals:["lean","reduce"], days:[5,6], levels:["intermediate","advanced"], splits:["Body-part"], gender:"any", cardio:true, rank:12, adult:false},
+ {name:"Whole Body Conditioning (Women)", url:"https://www.muscleandstrength.com/workouts/conditioning-workout-for-women.html", goals:["fitness","lean","reduce"], days:[3,4], levels:["beginner","intermediate"], splits:["Full Body"], gender:"female", cardio:true, rank:13, adult:false},
+ {name:"12 Week PPL for Women", url:"https://www.muscleandstrength.com/workouts/12-week-push-pull-legs-for-women", goals:["muscle","lean","stronger"], days:[6], levels:["intermediate"], splits:["Push/Pull/Legs"], gender:"female", cardio:false, rank:14, adult:false},
+ {name:"8 Week Muscle Building Program for Adults 40+", url:"https://www.muscleandstrength.com/content/8-week-muscle-building-program-adults-40", goals:["muscle","fitness","stronger"], days:[3,4], levels:["beginner","intermediate","advanced"], splits:["Full Body","Upper/Lower"], gender:"any", cardio:false, rank:20, adult:true},
+ {name:"10 Week Lean & Strong for Women 40+", url:"https://www.muscleandstrength.com/workouts/women-over-40", goals:["muscle","lean","fitness","reduce","stronger"], days:[3,4], levels:["beginner","intermediate","advanced"], splits:["Full Body","Upper/Lower"], gender:"female", cardio:true, rank:21, adult:true},
+];
+
+function score(p, gender, goal, days, level, split){
+  if(!p.goals.includes(goal)) return -1;
+  if(p.gender==="female" && gender!=="female") return -1;
+  let s=0;
+  s += p.days.includes(days) ? 40 : Math.max(0, 20 - 5*Math.min(...p.days.map(d=>Math.abs(days-d))));
+  s += (split!=="No preference") ? (p.splits.includes(split)?25:0) : 8;
+  s += p.levels.includes(level) ? 20 : 0;
+  if(p.gender===gender) s += 6;
+  s += Math.max(0, 10 - p.rank);
+  return s;
+}
+function pick(gender, goal, days, level, split, adult){
+  const pool = PLANS.filter(p=>p.adult===adult);
+  const scored = pool.map(p=>({p,sc:score(p,gender,goal,days,level,split)}))
+                     .filter(x=>x.sc>=0)
+                     .sort((a,b)=> b.sc-a.sc || a.p.rank-b.p.rank);
+  return scored.length ? scored[0].p : PLANS[0];
+}
+
+// ---------------- QUESTION FLOW ----------------
+const GOALS=[["muscle","Build muscle"],["lean","Get lean"],["stronger","Get stronger"],["reduce","Reduce bodyweight"],["fitness","Improve fitness"],["powerlifting","Practise powerlifting"]];
+const STEPS=[
+ {key:"gender", q:"What's your gender?", opts:[["male","Male"],["female","Female"]]},
+ {key:"over40", q:"Are you 40 or older?", opts:[["yes","Yes"],["no","No"]]},
+ {key:"adult", q:"Want a program designed specifically for 40+?", opts:[["yes","Yes – give me a 40+ program"],["no","No – treat me as standard"]], skip:a=>a.over40!=="yes"},
+ {key:"goal", q:"What's your main goal?", opts:GOALS, skip:a=>a.adult==="yes"},
+ {key:"days", q:"How many days per week will you train?", opts:[["2","2 days"],["3","3 days"],["4","4 days"],["5","5 days"],["6","6 days"]]},
+ {key:"level", q:"What's your training experience?", opts:[["beginner","Beginner"],["intermediate","Intermediate"],["advanced","Advanced"]]},
+ {key:"split", q:"Do you have a preferred split?", opts:[["Full Body","Full Body"],["Upper/Lower","Upper / Lower"],["Push/Pull/Legs","Push / Pull / Legs"],["No preference","No preference"]]},
+ {key:"cardio", q:"Add cardio sessions? (optional add-on)", opts:[["none","No cardio"],["2x","2× per week"],["3x","3× per week"]]},
+ {key:"stretch", q:"Add a stretching / mobility routine?", opts:[["yes","Yes, add mobility work"],["no","No thanks"]]},
+];
+
+const answers={}; let idx=0;
+const app=document.getElementById("app");
+
+function visibleSteps(){ return STEPS.filter(s=>!(s.skip&&s.skip(answers))); }
+function render(){
+  const steps=visibleSteps();
+  if(idx>=steps.length){ return renderResult(); }
+  const step=steps[idx];
+  const pct=Math.round((idx/steps.length)*100);
+  app.innerHTML=`
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <h1>Question ${idx+1} of ${steps.length}</h1>
+    <p class="q">${step.q}</p>
+    <div class="opts">${step.opts.map(([v,l],i)=>`
+      <div class="opt ${answers[step.key]===v?'sel':''}" data-v="${v}">
+        <span class="k">${i+1}</span><span>${l}</span>
+      </div>`).join("")}</div>
+    <div class="nav">
+      <button class="btn back" ${idx===0?'style="visibility:hidden"':''} id="back">Back</button>
+      <button class="btn next" id="next" ${answers[step.key]?'':'disabled'}>${idx===steps.length-1?'See my plan':'Next'}</button>
+    </div>`;
+  app.querySelectorAll(".opt").forEach(el=>el.onclick=()=>{
+    answers[step.key]=el.dataset.v;
+    render();
+  });
+  app.querySelector("#next").onclick=()=>{ if(answers[step.key]){ idx++; render(); } };
+  const b=app.querySelector("#back"); if(b) b.onclick=()=>{ idx--; render(); };
+  // keyboard 1-9
+  document.onkeydown=e=>{const n=parseInt(e.key);if(n>=1&&n<=step.opts.length){answers[step.key]=step.opts[n-1][0];render();}else if(e.key==="Enter"&&answers[step.key]){idx++;render();}};
+}
+
+function renderResult(){
+  document.onkeydown=null;
+  const adult = answers.over40==="yes" && answers.adult==="yes";
+  const goal = adult ? "muscle" : answers.goal;
+  const days = parseInt(answers.days);
+  const plan = pick(answers.gender, goal, days, answers.level, answers.split, adult);
+
+  const goalLabel = adult ? "40+ focused program" : (GOALS.find(g=>g[0]===answers.goal)||["",""])[1];
+  const modules=[];
+  if(answers.cardio!=="none") modules.push(`Cardio ${answers.cardio}/week`);
+  if(answers.stretch==="yes") modules.push("Mobility / stretching routine");
+  const cardioNote = plan.cardio ? "This plan already includes cardio." : "";
+
+  app.innerHTML=`
+    <div class="bar"><i style="width:100%"></i></div>
+    <div class="result">
+      <h2>Your recommended plan</h2>
+      <p class="plan">${plan.name}</p>
+      <p class="meta">Best for: ${plan.goals.join(", ")} · ${plan.days.join("/")} days/wk · ${plan.levels.join("/")} · ${plan.splits.join(", ")}</p>
+      <div class="chips">
+        <span class="chip">${goalLabel}</span>
+        <span class="chip">${days} days/week</span>
+        <span class="chip">${answers.level}</span>
+        <span class="chip">${answers.split}</span>
+        ${modules.map(m=>`<span class="chip mod">+ ${m}</span>`).join("")}
+      </div>
+      <a class="cta" href="${plan.url}" target="_blank" rel="noopener">Open the plan →</a>
+      <div class="why"><b>Why this plan:</b> matched on your goal (<b>${goalLabel}</b>), then training days and split, filtered to your <b>${answers.level}</b> level${answers.gender==="female"?", including women-specific options":""}. ${cardioNote}</div>
+      <div class="nav"><button class="btn back" id="restart">Start over</button><span></span></div>
+    </div>`;
+  app.querySelector("#restart").onclick=()=>{ for(const k in answers) delete answers[k]; idx=0; render(); };
+}
+
+render();
+</script>
+</body>
+</html>

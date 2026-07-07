@@ -1,0 +1,10 @@
+{
+  "name": "gym-weight-rep-engine",
+  "version": "1.0.0",
+  "description": "Weight & rep assignment + progression engine for the workout plans dataset.",
+  "type": "module",
+  "scripts": {
+    "enrich": "node scripts/enrich-plans.mjs",
+    "test": "node weight-rep-prescription.test.mjs"
+  }
+}

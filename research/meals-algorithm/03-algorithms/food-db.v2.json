@@ -1,0 +1,4948 @@
+{
+  "version": "2.0",
+  "note": "Per-serving estimates for common Pakistani foods, homemade preparation (restaurant versions run 20-40% higher in fat). v2 adds fiber_g and a portion{} realism block (unit/typical/max/bfMax/step) consumed by the meal engine to keep suggested portions realistic. Macros are Atwater-consistent and spot-verified against public references (USDA, foodstruct, Pakistani calorie charts).",
+  "count": 184,
+  "items": [
+    {
+      "id": 1,
+      "name": "Roti / Chapati (ghar ki, medium)",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 roti",
+      "serving_g": 40,
+      "kcal": 120,
+      "protein_g": 4,
+      "carbs_g": 24,
+      "fat_g": 1,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "roti",
+        "typical": 2.0,
+        "max": 3.0,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": [
+        "staple"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tandoori Roti",
+      "category": "Bread",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 roti",
+      "serving_g": 90,
+      "kcal": 255,
+      "protein_g": 8,
+      "carbs_g": 48,
+      "fat_g": 3,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "roti",
+        "typical": 1.5,
+        "max": 2.0,
+        "bfMax": 1.5,
+        "step": 0.5
+      },
+      "tags": [
+        "staple"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Whole-wheat / Bran Roti",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 roti",
+      "serving_g": 40,
+      "kcal": 110,
+      "protein_g": 4,
+      "carbs_g": 22,
+      "fat_g": 1,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "roti",
+        "typical": 2.0,
+        "max": 3.0,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": [
+        "staple",
+        "healthy"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Naan (plain)",
+      "category": "Bread",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 naan",
+      "serving_g": 120,
+      "kcal": 320,
+      "protein_g": 10,
+      "carbs_g": 56,
+      "fat_g": 6,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "naan",
+        "typical": 1.0,
+        "max": 2.0,
+        "bfMax": 1.0,
+        "step": 0.5
+      },
+      "tags": [
+        "staple"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Roghni Naan",
+      "category": "Bread",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 naan",
+      "serving_g": 130,
+      "kcal": 380,
+      "protein_g": 10,
+      "carbs_g": 58,
+      "fat_g": 12,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "naan",
+        "typical": 1.0,
+        "max": 1.5,
+        "bfMax": 1.0,
+        "step": 0.5
+      },
+      "tags": []
+    },
+    {
+      "id": 6,
+      "name": "Paratha (plain, ghee)",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 paratha",
+      "serving_g": 100,
+      "kcal": 330,
+      "protein_g": 6,
+      "carbs_g": 38,
+      "fat_g": 17,
+      "fiber_g": 2.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "paratha",
+        "typical": 1.0,
+        "max": 2.0,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Aloo Paratha",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 paratha",
+      "serving_g": 140,
+      "kcal": 350,
+      "protein_g": 7,
+      "carbs_g": 50,
+      "fat_g": 13,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "paratha",
+        "typical": 1.0,
+        "max": 2.0,
+        "bfMax": 1.5,
+        "step": 0.5
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Anda Paratha",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 paratha",
+      "serving_g": 160,
+      "kcal": 420,
+      "protein_g": 14,
+      "carbs_g": 40,
+      "fat_g": 22,
+      "fiber_g": 3.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "paratha",
+        "typical": 1.0,
+        "max": 1.5,
+        "bfMax": 1.5,
+        "step": 0.5
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Puri",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 puri",
+      "serving_g": 40,
+      "kcal": 140,
+      "protein_g": 2,
+      "carbs_g": 15,
+      "fat_g": 8,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "puri",
+        "typical": 2.0,
+        "max": 4.0,
+        "bfMax": 4.0,
+        "step": 1.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Kulcha",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "lunch"
+      ],
+      "serving": "1 kulcha",
+      "serving_g": 100,
+      "kcal": 270,
+      "protein_g": 8,
+      "carbs_g": 50,
+      "fat_g": 4,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "kulcha",
+        "typical": 1.0,
+        "max": 2.0,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": []
+    },
+    {
+      "id": 11,
+      "name": "Double Roti (white bread)",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 slice",
+      "serving_g": 25,
+      "kcal": 70,
+      "protein_g": 2,
+      "carbs_g": 13,
+      "fat_g": 1,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "slice",
+        "typical": 2.0,
+        "max": 4.0,
+        "bfMax": 4.0,
+        "step": 1.0
+      },
+      "tags": []
+    },
+    {
+      "id": 12,
+      "name": "Brown Bread",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 slice",
+      "serving_g": 25,
+      "kcal": 70,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 1,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "slice",
+        "typical": 2.0,
+        "max": 4.0,
+        "bfMax": 4.0,
+        "step": 1.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "White Rice (boiled)",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 cup",
+      "serving_g": 160,
+      "kcal": 205,
+      "protein_g": 4,
+      "carbs_g": 45,
+      "fat_g": 1,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "staple"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Brown Rice (boiled)",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 cup",
+      "serving_g": 160,
+      "kcal": 215,
+      "protein_g": 5,
+      "carbs_g": 45,
+      "fat_g": 2,
+      "fiber_g": 3.5,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "staple",
+        "healthy"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Chicken Biryani",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 350,
+      "kcal": 450,
+      "protein_g": 24,
+      "carbs_g": 52,
+      "fat_g": 16,
+      "fiber_g": 3.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Beef Biryani",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 350,
+      "kcal": 480,
+      "protein_g": 25,
+      "carbs_g": 50,
+      "fat_g": 19,
+      "fiber_g": 3.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Chicken Pulao",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 300,
+      "kcal": 400,
+      "protein_g": 22,
+      "carbs_g": 48,
+      "fat_g": 13,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Mutton Pulao",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 320,
+      "kcal": 470,
+      "protein_g": 24,
+      "carbs_g": 48,
+      "fat_g": 19,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Daal Chawal",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 350,
+      "kcal": 380,
+      "protein_g": 13,
+      "carbs_g": 62,
+      "fat_g": 8,
+      "fiber_g": 6.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Khichdi",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 300,
+      "kcal": 300,
+      "protein_g": 10,
+      "carbs_g": 50,
+      "fat_g": 6,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Egg Fried Rice",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 300,
+      "kcal": 420,
+      "protein_g": 14,
+      "carbs_g": 55,
+      "fat_g": 15,
+      "fiber_g": 2.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": []
+    },
+    {
+      "id": 22,
+      "name": "Zarda (sweet rice)",
+      "category": "Rice",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 320,
+      "protein_g": 4,
+      "carbs_g": 55,
+      "fat_g": 9,
+      "fiber_g": 3.3,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Chicken Karahi",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving (2 pcs + gravy)",
+      "serving_g": 250,
+      "kcal": 380,
+      "protein_g": 30,
+      "carbs_g": 8,
+      "fat_g": 25,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Mutton Karahi",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 450,
+      "protein_g": 28,
+      "carbs_g": 7,
+      "fat_g": 34,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Chicken Korma",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 400,
+      "protein_g": 26,
+      "carbs_g": 10,
+      "fat_g": 28,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Chicken Handi (boneless)",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 420,
+      "protein_g": 30,
+      "carbs_g": 8,
+      "fat_g": 29,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Beef Nihari",
+      "category": "Salan",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 300,
+      "kcal": 450,
+      "protein_g": 28,
+      "carbs_g": 12,
+      "fat_g": 32,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Haleem",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 250,
+      "kcal": 350,
+      "protein_g": 22,
+      "carbs_g": 30,
+      "fat_g": 15,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Paya",
+      "category": "Salan",
+      "meal_times": [
+        "breakfast",
+        "lunch"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 300,
+      "kcal": 350,
+      "protein_g": 25,
+      "carbs_g": 6,
+      "fat_g": 25,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Aloo Gosht",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 300,
+      "protein_g": 18,
+      "carbs_g": 15,
+      "fat_g": 18,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Beef Keema",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 280,
+      "protein_g": 22,
+      "carbs_g": 6,
+      "fat_g": 18,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Kofta Curry",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 koftay + gravy",
+      "serving_g": 200,
+      "kcal": 330,
+      "protein_g": 20,
+      "carbs_g": 10,
+      "fat_g": 23,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Fish Curry",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 200,
+      "kcal": 280,
+      "protein_g": 24,
+      "carbs_g": 8,
+      "fat_g": 16,
+      "fiber_g": 2.0,
+      "protein_source": "fish",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Palak Gosht",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 320,
+      "protein_g": 22,
+      "carbs_g": 9,
+      "fat_g": 21,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Karela Gosht",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 290,
+      "protein_g": 20,
+      "carbs_g": 10,
+      "fat_g": 19,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Chicken Jalfrezi",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 320,
+      "protein_g": 28,
+      "carbs_g": 12,
+      "fat_g": 17,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Butter Chicken",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 430,
+      "protein_g": 26,
+      "carbs_g": 12,
+      "fat_g": 30,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Chicken Shashlik (with gravy)",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 300,
+      "kcal": 350,
+      "protein_g": 30,
+      "carbs_g": 18,
+      "fat_g": 16,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Daal Chana",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 180,
+      "protein_g": 10,
+      "carbs_g": 25,
+      "fat_g": 5,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Daal Maash",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 190,
+      "protein_g": 11,
+      "carbs_g": 26,
+      "fat_g": 5,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Daal Masoor",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 170,
+      "protein_g": 10,
+      "carbs_g": 24,
+      "fat_g": 4,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Daal Moong",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 160,
+      "protein_g": 10,
+      "carbs_g": 24,
+      "fat_g": 3,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Lobia (black-eyed peas)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 190,
+      "protein_g": 11,
+      "carbs_g": 28,
+      "fat_g": 4,
+      "fiber_g": 9.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Cholay / Chana Masala",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 210,
+      "protein_g": 10,
+      "carbs_g": 30,
+      "fat_g": 6,
+      "fiber_g": 9.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Kala Chana (boiled)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 160,
+      "kcal": 220,
+      "protein_g": 12,
+      "carbs_g": 35,
+      "fat_g": 4,
+      "fiber_g": 11.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Aloo Bhujia (sabzi)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 180,
+      "protein_g": 3,
+      "carbs_g": 25,
+      "fat_g": 8,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Bhindi Masala",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 150,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 10,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Baingan Bharta",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 140,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 9,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Mixed Sabzi",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 130,
+      "protein_g": 4,
+      "carbs_g": 15,
+      "fat_g": 6,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Sarson ka Saag",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 160,
+      "protein_g": 5,
+      "carbs_g": 10,
+      "fat_g": 11,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Kaddu Sabzi",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 110,
+      "protein_g": 2,
+      "carbs_g": 14,
+      "fat_g": 5,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Palak Paneer",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 280,
+      "protein_g": 12,
+      "carbs_g": 10,
+      "fat_g": 22,
+      "fiber_g": 4.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Chicken Tikka (leg quarter)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 piece",
+      "serving_g": 200,
+      "kcal": 300,
+      "protein_g": 35,
+      "carbs_g": 3,
+      "fat_g": 17,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Chicken Boti (boneless, grilled)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "6 pieces",
+      "serving_g": 150,
+      "kcal": 280,
+      "protein_g": 34,
+      "carbs_g": 4,
+      "fat_g": 14,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Chicken Malai Boti",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "6 pieces",
+      "serving_g": 150,
+      "kcal": 330,
+      "protein_g": 32,
+      "carbs_g": 5,
+      "fat_g": 20,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Beef Seekh Kabab",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 kabab",
+      "serving_g": 120,
+      "kcal": 280,
+      "protein_g": 18,
+      "carbs_g": 6,
+      "fat_g": 20,
+      "fiber_g": 0.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Chicken Seekh Kabab",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 kabab",
+      "serving_g": 120,
+      "kcal": 220,
+      "protein_g": 20,
+      "carbs_g": 5,
+      "fat_g": 13,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Chapli Kabab",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 kabab",
+      "serving_g": 120,
+      "kcal": 350,
+      "protein_g": 16,
+      "carbs_g": 10,
+      "fat_g": 27,
+      "fiber_g": 0.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Shami Kabab",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 kabab",
+      "serving_g": 60,
+      "kcal": 140,
+      "protein_g": 9,
+      "carbs_g": 8,
+      "fat_g": 8,
+      "fiber_g": 0.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 60,
+      "name": "Grilled Fish (tandoori)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 fillet",
+      "serving_g": 200,
+      "kcal": 320,
+      "protein_g": 40,
+      "carbs_g": 4,
+      "fat_g": 15,
+      "fiber_g": 0.0,
+      "protein_source": "fish",
+      "portion": {
+        "unit": "fillet",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Fried Fish (Lahori)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 200,
+      "kcal": 420,
+      "protein_g": 35,
+      "carbs_g": 15,
+      "fat_g": 24,
+      "fiber_g": 0.0,
+      "protein_source": "fish",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Chargha",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 quarter",
+      "serving_g": 250,
+      "kcal": 350,
+      "protein_g": 38,
+      "carbs_g": 2,
+      "fat_g": 21,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "quarter",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Grilled Chicken Breast (plain)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 breast",
+      "serving_g": 150,
+      "kcal": 240,
+      "protein_g": 45,
+      "carbs_g": 0,
+      "fat_g": 6,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "breast",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Boiled Chicken Breast",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 breast",
+      "serving_g": 150,
+      "kcal": 230,
+      "protein_g": 43,
+      "carbs_g": 0,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "breast",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Beef Steak",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 steak",
+      "serving_g": 200,
+      "kcal": 400,
+      "protein_g": 50,
+      "carbs_g": 0,
+      "fat_g": 21,
+      "fiber_g": 0.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "steak",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Mutton Chops",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 chops",
+      "serving_g": 150,
+      "kcal": 300,
+      "protein_g": 24,
+      "carbs_g": 1,
+      "fat_g": 22,
+      "fiber_g": 0.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Tuna (canned in water)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 can",
+      "serving_g": 120,
+      "kcal": 120,
+      "protein_g": 26,
+      "carbs_g": 0,
+      "fat_g": 1,
+      "fiber_g": 0.0,
+      "protein_source": "fish",
+      "portion": {
+        "unit": "can",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Boiled Egg",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 egg",
+      "serving_g": 50,
+      "kcal": 70,
+      "protein_g": 6,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "egg",
+        "typical": 2.0,
+        "max": 4.0,
+        "bfMax": 4.0,
+        "step": 1.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Fried Egg",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 egg",
+      "serving_g": 55,
+      "kcal": 100,
+      "protein_g": 6,
+      "carbs_g": 1,
+      "fat_g": 8,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "egg",
+        "typical": 2.0,
+        "max": 3.0,
+        "bfMax": 3.0,
+        "step": 1.0
+      },
+      "tags": []
+    },
+    {
+      "id": 70,
+      "name": "Omelette (2 eggs)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 omelette",
+      "serving_g": 120,
+      "kcal": 220,
+      "protein_g": 13,
+      "carbs_g": 2,
+      "fat_g": 17,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "omelette",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 71,
+      "name": "Anda Bhurji (2 eggs)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 serving",
+      "serving_g": 130,
+      "kcal": 240,
+      "protein_g": 13,
+      "carbs_g": 4,
+      "fat_g": 18,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 72,
+      "name": "Egg Whites",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "4 whites",
+      "serving_g": 130,
+      "kcal": 68,
+      "protein_g": 14,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Doodh (full-fat milk)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 glass (250ml)",
+      "serving_g": 250,
+      "kcal": 150,
+      "protein_g": 8,
+      "carbs_g": 12,
+      "fat_g": 8,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 74,
+      "name": "Doodh (skimmed milk)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 glass (250ml)",
+      "serving_g": 250,
+      "kcal": 90,
+      "protein_g": 9,
+      "carbs_g": 12,
+      "fat_g": 1,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Dahi",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 90,
+      "protein_g": 5,
+      "carbs_g": 7,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 76,
+      "name": "Greek Yogurt",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 170,
+      "kcal": 100,
+      "protein_g": 17,
+      "carbs_g": 6,
+      "fat_g": 1,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Paneer",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "50 g",
+      "serving_g": 50,
+      "kcal": 130,
+      "protein_g": 9,
+      "carbs_g": 2,
+      "fat_g": 10,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Cheese Slice",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 slice",
+      "serving_g": 20,
+      "kcal": 60,
+      "protein_g": 4,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "slice",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 79,
+      "name": "Desi Ghee",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 tbsp",
+      "serving_g": 14,
+      "kcal": 120,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 14,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "tbsp",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 80,
+      "name": "Butter",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 tsp",
+      "serving_g": 5,
+      "kcal": 35,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 4,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "tsp",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 81,
+      "name": "Lassi (meethi)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 glass",
+      "serving_g": 300,
+      "kcal": 220,
+      "protein_g": 6,
+      "carbs_g": 35,
+      "fat_g": 6,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Lassi (namkeen)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "lunch"
+      ],
+      "serving": "1 glass",
+      "serving_g": 300,
+      "kcal": 100,
+      "protein_g": 5,
+      "carbs_g": 8,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 83,
+      "name": "Halwa Puri Chana (full plate)",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "2 puri + halwa + chana",
+      "serving_g": 350,
+      "kcal": 700,
+      "protein_g": 12,
+      "carbs_g": 85,
+      "fat_g": 35,
+      "fiber_g": 5.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "puri",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "fried",
+        "sweet"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Oats (cooked in water)",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 240,
+      "kcal": 150,
+      "protein_g": 5,
+      "carbs_g": 27,
+      "fat_g": 3,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Oats with Milk",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 300,
+      "kcal": 250,
+      "protein_g": 11,
+      "carbs_g": 35,
+      "fat_g": 7,
+      "fiber_g": 4.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Cornflakes with Milk",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 250,
+      "kcal": 220,
+      "protein_g": 8,
+      "carbs_g": 40,
+      "fat_g": 4,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": []
+    },
+    {
+      "id": 87,
+      "name": "Samosa (aloo)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 samosa",
+      "serving_g": 60,
+      "kcal": 150,
+      "protein_g": 3,
+      "carbs_g": 17,
+      "fat_g": 8,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "samosa",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Samosa (chicken)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 samosa",
+      "serving_g": 60,
+      "kcal": 160,
+      "protein_g": 6,
+      "carbs_g": 15,
+      "fat_g": 9,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "samosa",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Pakora",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 plate",
+      "serving_g": 100,
+      "kcal": 280,
+      "protein_g": 7,
+      "carbs_g": 25,
+      "fat_g": 17,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Chicken Paratha Roll",
+      "category": "Snack",
+      "meal_times": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 roll",
+      "serving_g": 200,
+      "kcal": 400,
+      "protein_g": 18,
+      "carbs_g": 38,
+      "fat_g": 20,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "roll",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Chicken Shawarma",
+      "category": "Snack",
+      "meal_times": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 shawarma",
+      "serving_g": 180,
+      "kcal": 350,
+      "protein_g": 20,
+      "carbs_g": 35,
+      "fat_g": 14,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "shawarma",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Bun Kabab",
+      "category": "Snack",
+      "meal_times": [
+        "lunch",
+        "snack"
+      ],
+      "serving": "1 bun kabab",
+      "serving_g": 180,
+      "kcal": 380,
+      "protein_g": 14,
+      "carbs_g": 45,
+      "fat_g": 16,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Dahi Bhalla",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 plate",
+      "serving_g": 200,
+      "kcal": 250,
+      "protein_g": 8,
+      "carbs_g": 30,
+      "fat_g": 11,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": []
+    },
+    {
+      "id": 94,
+      "name": "Chana Chaat",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 plate",
+      "serving_g": 200,
+      "kcal": 220,
+      "protein_g": 9,
+      "carbs_g": 32,
+      "fat_g": 6,
+      "fiber_g": 8.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Fruit Chaat",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 130,
+      "protein_g": 2,
+      "carbs_g": 30,
+      "fat_g": 1,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Gol Gappay",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "6 pcs + pani",
+      "serving_g": 120,
+      "kcal": 180,
+      "protein_g": 3,
+      "carbs_g": 30,
+      "fat_g": 5,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 97,
+      "name": "French Fries",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 medium serving",
+      "serving_g": 115,
+      "kcal": 340,
+      "protein_g": 4,
+      "carbs_g": 44,
+      "fat_g": 16,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Chips (packet)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 small packet",
+      "serving_g": 30,
+      "kcal": 160,
+      "protein_g": 2,
+      "carbs_g": 15,
+      "fat_g": 10,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "packet",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Nimco Mix",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 handful",
+      "serving_g": 30,
+      "kcal": 160,
+      "protein_g": 4,
+      "carbs_g": 13,
+      "fat_g": 10,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "handful",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "fried"
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Plain Biscuits (Marie-type)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "2 biscuits",
+      "serving_g": 14,
+      "kcal": 60,
+      "protein_g": 1,
+      "carbs_g": 10,
+      "fat_g": 2,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": []
+    },
+    {
+      "id": 101,
+      "name": "Rusk",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 rusk",
+      "serving_g": 10,
+      "kcal": 45,
+      "protein_g": 1,
+      "carbs_g": 8,
+      "fat_g": 1,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": []
+    },
+    {
+      "id": 102,
+      "name": "Almonds",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "10 almonds",
+      "serving_g": 12,
+      "kcal": 70,
+      "protein_g": 3,
+      "carbs_g": 3,
+      "fat_g": 6,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Roasted Peanuts",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 handful",
+      "serving_g": 30,
+      "kcal": 170,
+      "protein_g": 7,
+      "carbs_g": 5,
+      "fat_g": 14,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "handful",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Peanut Butter",
+      "category": "Snack",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 tbsp",
+      "serving_g": 16,
+      "kcal": 95,
+      "protein_g": 4,
+      "carbs_g": 3,
+      "fat_g": 8,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "tbsp",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Khajoor (dates)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "2 dates",
+      "serving_g": 16,
+      "kcal": 45,
+      "protein_g": 0,
+      "carbs_g": 12,
+      "fat_g": 0,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 4.0,
+        "step": 1.0,
+        "bfMax": 4.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Gulab Jamun",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 piece",
+      "serving_g": 40,
+      "kcal": 150,
+      "protein_g": 2,
+      "carbs_g": 20,
+      "fat_g": 7,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet",
+        "fried"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Jalebi",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "2 pieces",
+      "serving_g": 60,
+      "kcal": 210,
+      "protein_g": 1,
+      "carbs_g": 33,
+      "fat_g": 8,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet",
+        "fried"
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Kheer",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 250,
+      "protein_g": 6,
+      "carbs_g": 35,
+      "fat_g": 9,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Sooji ka Halwa",
+      "category": "Sweet",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 100,
+      "kcal": 300,
+      "protein_g": 4,
+      "carbs_g": 40,
+      "fat_g": 14,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Gajar ka Halwa",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 120,
+      "kcal": 280,
+      "protein_g": 5,
+      "carbs_g": 35,
+      "fat_g": 14,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Ras Malai",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 piece",
+      "serving_g": 80,
+      "kcal": 180,
+      "protein_g": 5,
+      "carbs_g": 20,
+      "fat_g": 9,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Barfi",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 piece",
+      "serving_g": 30,
+      "kcal": 120,
+      "protein_g": 2,
+      "carbs_g": 15,
+      "fat_g": 6,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Kulfi",
+      "category": "Sweet",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 kulfi",
+      "serving_g": 100,
+      "kcal": 200,
+      "protein_g": 4,
+      "carbs_g": 22,
+      "fat_g": 11,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Chai (doodh patti, with sugar)",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 200,
+      "kcal": 120,
+      "protein_g": 3,
+      "carbs_g": 14,
+      "fat_g": 6,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Chai (regular, 1 tsp sugar)",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 200,
+      "kcal": 60,
+      "protein_g": 2,
+      "carbs_g": 8,
+      "fat_g": 3,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": []
+    },
+    {
+      "id": 116,
+      "name": "Green Tea (no sugar)",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 200,
+      "kcal": 2,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Soft Drink",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 can (330ml)",
+      "serving_g": 330,
+      "kcal": 140,
+      "protein_g": 0,
+      "carbs_g": 35,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "can",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Fresh Orange Juice",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 110,
+      "protein_g": 2,
+      "carbs_g": 26,
+      "fat_g": 0,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": []
+    },
+    {
+      "id": 119,
+      "name": "Sugarcane Juice (roh)",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 180,
+      "protein_g": 0,
+      "carbs_g": 45,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Shikanjabeen",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 90,
+      "protein_g": 0,
+      "carbs_g": 23,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Mango Shake",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 300,
+      "kcal": 280,
+      "protein_g": 6,
+      "carbs_g": 45,
+      "fat_g": 9,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Rooh Afza (with water)",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 100,
+      "protein_g": 0,
+      "carbs_g": 25,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Whey Protein (1 scoop in water)",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 scoop",
+      "serving_g": 35,
+      "kcal": 120,
+      "protein_g": 24,
+      "carbs_g": 3,
+      "fat_g": 2,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "scoop",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Banana (kela)",
+      "category": "Fruit",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 medium",
+      "serving_g": 118,
+      "kcal": 105,
+      "protein_g": 1,
+      "carbs_g": 27,
+      "fat_g": 0,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Apple (saib)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 medium",
+      "serving_g": 180,
+      "kcal": 95,
+      "protein_g": 1,
+      "carbs_g": 25,
+      "fat_g": 0,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Mango (aam)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup sliced",
+      "serving_g": 165,
+      "kcal": 100,
+      "protein_g": 1,
+      "carbs_g": 25,
+      "fat_g": 1,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "slice",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Orange (kinnow)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 medium",
+      "serving_g": 130,
+      "kcal": 62,
+      "protein_g": 1,
+      "carbs_g": 15,
+      "fat_g": 0,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Guava (amrood)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 medium",
+      "serving_g": 100,
+      "kcal": 68,
+      "protein_g": 3,
+      "carbs_g": 14,
+      "fat_g": 1,
+      "fiber_g": 5.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Watermelon (tarbooz)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 150,
+      "kcal": 46,
+      "protein_g": 1,
+      "carbs_g": 11,
+      "fat_g": 0,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Kachumber Salad",
+      "category": "Fruit",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 150,
+      "kcal": 40,
+      "protein_g": 2,
+      "carbs_g": 8,
+      "fat_g": 0,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Murgh Cholay",
+      "category": "Salan",
+      "meal_times": [
+        "breakfast",
+        "lunch"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 280,
+      "protein_g": 22,
+      "carbs_g": 22,
+      "fat_g": 12,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Vegetable Omelette (2 eggs)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 omelette",
+      "serving_g": 150,
+      "kcal": 230,
+      "protein_g": 14,
+      "carbs_g": 6,
+      "fat_g": 17,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "omelette",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Grilled Chicken Sandwich (brown bread)",
+      "category": "Snack",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "snack"
+      ],
+      "serving": "1 sandwich",
+      "serving_g": 180,
+      "kcal": 320,
+      "protein_g": 28,
+      "carbs_g": 34,
+      "fat_g": 8,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "sandwich",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Grilled Chicken Salad",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 250,
+      "kcal": 280,
+      "protein_g": 32,
+      "carbs_g": 10,
+      "fat_g": 12,
+      "fiber_g": 0.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Chicken Corn Soup",
+      "category": "Snack",
+      "meal_times": [
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 250,
+      "kcal": 160,
+      "protein_g": 12,
+      "carbs_g": 20,
+      "fat_g": 4,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Chicken Yakhni (clear soup)",
+      "category": "Snack",
+      "meal_times": [
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 250,
+      "kcal": 80,
+      "protein_g": 10,
+      "carbs_g": 2,
+      "fat_g": 3,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Raita",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 100,
+      "kcal": 60,
+      "protein_g": 3,
+      "carbs_g": 5,
+      "fat_g": 3,
+      "fiber_g": 1.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Sattu Drink",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 180,
+      "protein_g": 7,
+      "carbs_g": 30,
+      "fat_g": 3,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Missi Roti",
+      "category": "Bread",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 roti",
+      "serving_g": 60,
+      "kcal": 170,
+      "protein_g": 6,
+      "carbs_g": 28,
+      "fat_g": 4,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "roti",
+        "typical": 1.5,
+        "max": 2.5,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": [
+        "staple",
+        "healthy"
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Sheermal",
+      "category": "Bread",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 piece",
+      "serving_g": 90,
+      "kcal": 300,
+      "protein_g": 6,
+      "carbs_g": 48,
+      "fat_g": 9,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "bfMax": 2.0,
+        "step": 0.5
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 141,
+      "name": "Vegetable Biryani",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 330,
+      "kcal": 400,
+      "protein_g": 10,
+      "carbs_g": 62,
+      "fat_g": 13,
+      "fiber_g": 5.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Matar Pulao",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 300,
+      "kcal": 360,
+      "protein_g": 8,
+      "carbs_g": 60,
+      "fat_g": 10,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Rajma Chawal",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 350,
+      "kcal": 400,
+      "protein_g": 15,
+      "carbs_g": 65,
+      "fat_g": 8,
+      "fiber_g": 9.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_protein",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Channa Pulao",
+      "category": "Rice",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 plate",
+      "serving_g": 320,
+      "kcal": 390,
+      "protein_g": 13,
+      "carbs_g": 63,
+      "fat_g": 9,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Daal Gosht",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 340,
+      "protein_g": 24,
+      "carbs_g": 18,
+      "fat_g": 18,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Aloo Keema",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 320,
+      "protein_g": 20,
+      "carbs_g": 16,
+      "fat_g": 20,
+      "fiber_g": 2.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Anda Curry (egg salan)",
+      "category": "Salan",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 eggs + gravy",
+      "serving_g": 250,
+      "kcal": 300,
+      "protein_g": 16,
+      "carbs_g": 10,
+      "fat_g": 22,
+      "fiber_g": 2.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "egg",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "egg",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Chicken White Karahi",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 400,
+      "protein_g": 30,
+      "carbs_g": 8,
+      "fat_g": 28,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Achari Chicken",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 serving",
+      "serving_g": 250,
+      "kcal": 380,
+      "protein_g": 29,
+      "carbs_g": 9,
+      "fat_g": 26,
+      "fiber_g": 2.0,
+      "protein_source": "chicken",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Bhindi Gosht",
+      "category": "Salan",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 250,
+      "kcal": 300,
+      "protein_g": 20,
+      "carbs_g": 12,
+      "fat_g": 18,
+      "fiber_g": 2.0,
+      "protein_source": "mutton",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Daal Palak (veg)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 180,
+      "protein_g": 10,
+      "carbs_g": 22,
+      "fat_g": 6,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 152,
+      "name": "Aloo Matar",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 170,
+      "protein_g": 5,
+      "carbs_g": 24,
+      "fat_g": 7,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 153,
+      "name": "Gobi Aloo",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 160,
+      "protein_g": 4,
+      "carbs_g": 20,
+      "fat_g": 8,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 154,
+      "name": "Turai Sabzi",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 120,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 7,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 155,
+      "name": "Tinda Sabzi",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 120,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 7,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 156,
+      "name": "Methi Aloo",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 200,
+      "kcal": 160,
+      "protein_g": 4,
+      "carbs_g": 20,
+      "fat_g": 8,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg"
+      ]
+    },
+    {
+      "id": 157,
+      "name": "Rajma (kidney beans)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 180,
+      "kcal": 210,
+      "protein_g": 12,
+      "carbs_g": 30,
+      "fat_g": 4,
+      "fiber_g": 11.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 158,
+      "name": "Soya Keema (veg)",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 180,
+      "kcal": 230,
+      "protein_g": 20,
+      "carbs_g": 18,
+      "fat_g": 9,
+      "fiber_g": 8.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_protein",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Tofu Bhurji",
+      "category": "Daal/Sabzi",
+      "meal_times": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "serving": "1 katori",
+      "serving_g": 180,
+      "kcal": 200,
+      "protein_g": 16,
+      "carbs_g": 8,
+      "fat_g": 12,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 160,
+      "name": "Reshmi Kabab",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "2 kabab",
+      "serving_g": 120,
+      "kcal": 240,
+      "protein_g": 22,
+      "carbs_g": 4,
+      "fat_g": 15,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "kabab",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 161,
+      "name": "Grilled Prawns",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "8 prawns",
+      "serving_g": 150,
+      "kcal": 180,
+      "protein_g": 30,
+      "carbs_g": 3,
+      "fat_g": 5,
+      "fiber_g": 0.0,
+      "protein_source": "fish",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "fish",
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 162,
+      "name": "Beef Boti (grilled)",
+      "category": "BBQ/Protein",
+      "meal_times": [
+        "lunch",
+        "dinner"
+      ],
+      "serving": "6 pieces",
+      "serving_g": 150,
+      "kcal": 300,
+      "protein_g": 34,
+      "carbs_g": 3,
+      "fat_g": 17,
+      "fiber_g": 0.0,
+      "protein_source": "beef",
+      "portion": {
+        "unit": "piece",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "high_protein"
+      ]
+    },
+    {
+      "id": 163,
+      "name": "Buttermilk (chaach)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 250,
+      "kcal": 70,
+      "protein_g": 5,
+      "carbs_g": 8,
+      "fat_g": 2,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 164,
+      "name": "Flavored Yogurt",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 150,
+      "kcal": 140,
+      "protein_g": 6,
+      "carbs_g": 22,
+      "fat_g": 3,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 165,
+      "name": "Cottage Cheese (low-fat)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 katori",
+      "serving_g": 150,
+      "kcal": 140,
+      "protein_g": 20,
+      "carbs_g": 6,
+      "fat_g": 4,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "katori",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Boiled Egg Whites (4)",
+      "category": "Eggs/Dairy",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "4 whites",
+      "serving_g": 130,
+      "kcal": 68,
+      "protein_g": 14,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Besan Chilla (veg)",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "2 chilla",
+      "serving_g": 180,
+      "kcal": 260,
+      "protein_g": 14,
+      "carbs_g": 28,
+      "fat_g": 10,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "veg",
+        "healthy"
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Aloo Anda (bhujia)",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 serving",
+      "serving_g": 180,
+      "kcal": 300,
+      "protein_g": 14,
+      "carbs_g": 14,
+      "fat_g": 21,
+      "fiber_g": 0.8,
+      "protein_source": "egg",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "egg"
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Daliya (porridge, milk)",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 300,
+      "kcal": 220,
+      "protein_g": 9,
+      "carbs_g": 38,
+      "fat_g": 4,
+      "fiber_g": 5.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 1.5,
+        "step": 0.5,
+        "bfMax": 1.5
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Keema Paratha",
+      "category": "Breakfast",
+      "meal_times": [
+        "breakfast"
+      ],
+      "serving": "1 paratha",
+      "serving_g": 170,
+      "kcal": 420,
+      "protein_g": 18,
+      "carbs_g": 42,
+      "fat_g": 21,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "paratha",
+        "typical": 1.0,
+        "max": 1.5,
+        "bfMax": 1.5,
+        "step": 0.5
+      },
+      "tags": [
+        "fried",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 171,
+      "name": "Popcorn (plain)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 30,
+      "kcal": 120,
+      "protein_g": 3,
+      "carbs_g": 24,
+      "fat_g": 2,
+      "fiber_g": 4.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 172,
+      "name": "Makhana (fox nuts)",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 bowl",
+      "serving_g": 30,
+      "kcal": 110,
+      "protein_g": 4,
+      "carbs_g": 20,
+      "fat_g": 1,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "bowl",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 173,
+      "name": "Dry Fruit Mix",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 handful",
+      "serving_g": 30,
+      "kcal": 160,
+      "protein_g": 5,
+      "carbs_g": 12,
+      "fat_g": 11,
+      "fiber_g": 3.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "handful",
+        "typical": 1.0,
+        "max": 3.0,
+        "step": 1.0,
+        "bfMax": 3.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Protein Bar",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 bar",
+      "serving_g": 60,
+      "kcal": 220,
+      "protein_g": 20,
+      "carbs_g": 22,
+      "fat_g": 7,
+      "fiber_g": 2.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "bar",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_protein"
+      ]
+    },
+    {
+      "id": 175,
+      "name": "Chholay Chaat",
+      "category": "Snack",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 plate",
+      "serving_g": 200,
+      "kcal": 230,
+      "protein_g": 10,
+      "carbs_g": 34,
+      "fat_g": 6,
+      "fiber_g": 9.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "plate",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 1.0,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "veg",
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 176,
+      "name": "Grapes (angoor)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 150,
+      "kcal": 90,
+      "protein_g": 1,
+      "carbs_g": 23,
+      "fat_g": 0,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 177,
+      "name": "Papaya (papita)",
+      "category": "Fruit",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 145,
+      "kcal": 62,
+      "protein_g": 1,
+      "carbs_g": 16,
+      "fat_g": 0,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 178,
+      "name": "Pomegranate (anaar)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 174,
+      "kcal": 145,
+      "protein_g": 3,
+      "carbs_g": 33,
+      "fat_g": 2,
+      "fiber_g": 7.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Pear (nashpati)",
+      "category": "Fruit",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 medium",
+      "serving_g": 178,
+      "kcal": 100,
+      "protein_g": 1,
+      "carbs_g": 27,
+      "fat_g": 0,
+      "fiber_g": 6.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy",
+        "high_fiber"
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Melon (kharbooza)",
+      "category": "Fruit",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 160,
+      "kcal": 54,
+      "protein_g": 1,
+      "carbs_g": 13,
+      "fat_g": 0,
+      "fiber_g": 1.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 2.0,
+        "step": 0.5,
+        "bfMax": 2.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 181,
+      "name": "Dates (khajoor, plain)",
+      "category": "Fruit",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "3 dates",
+      "serving_g": 24,
+      "kcal": 66,
+      "protein_g": 1,
+      "carbs_g": 16,
+      "fat_g": 0,
+      "fiber_g": 2.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "serving",
+        "typical": 1.0,
+        "max": 4.0,
+        "step": 1.0,
+        "bfMax": 4.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 182,
+      "name": "Coffee (with milk, sugar)",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 200,
+      "kcal": 90,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 3,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Black Coffee (no sugar)",
+      "category": "Drink",
+      "meal_times": [
+        "breakfast",
+        "snack"
+      ],
+      "serving": "1 cup",
+      "serving_g": 200,
+      "kcal": 5,
+      "protein_g": 0,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "dairy",
+      "portion": {
+        "unit": "cup",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    },
+    {
+      "id": 184,
+      "name": "Coconut Water",
+      "category": "Drink",
+      "meal_times": [
+        "snack"
+      ],
+      "serving": "1 glass",
+      "serving_g": 240,
+      "kcal": 44,
+      "protein_g": 0,
+      "carbs_g": 11,
+      "fat_g": 0,
+      "fiber_g": 0.0,
+      "protein_source": "plant",
+      "portion": {
+        "unit": "glass",
+        "typical": 1.0,
+        "max": 1.0,
+        "step": 1.0,
+        "bfMax": 1.0
+      },
+      "tags": [
+        "healthy"
+      ]
+    }
+  ]
+}

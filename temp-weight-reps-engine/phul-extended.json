@@ -1,0 +1,261 @@
+{
+  "_README": "Extended PHUL example. Three new blocks: (1) loadConfig — one global object for the whole app; (2) userProfile — per-user strength state the engine reads/writes; (3) per-exercise + per-plan load/progression fields. Plan no longer stores weights; the engine derives them. See weight-assignment-guide.md for the algorithm.",
+
+  "loadConfig": {
+    "units": "kg",
+    "e1rmFormula": "fitbod_weight_dependent",
+    "fitbod": "1rm = w * (1 + pow(r-1, 0.85) / k);  k = max(0.5, -2.55 + 4.58*ln(w));  w in kg, r reps; r=1 -> 1rm=w",
+    "fitbodParams": { "alpha": 0.85, "a": -2.55, "b": 4.58, "kFloor": 0.5, "units": "kg" },
+    "fitbodSource": "arXiv:2603.17495 — fit on 303,494 near-failure sets; 17-22% more consistent than Epley/Brzycki/Wathen/Mayhew",
+    "epley_fallback": "1rm = w * (1 + reps/30)",
+    "brzycki_fallback": "1rm = w * 36 / (37 - reps)",
+    "trustRepsMax": 12,
+    "trainingMaxFactor": 0.9,
+    "defaultTargetRIR": 2,
+    "repToPercent": { "1":1.00,"2":0.97,"3":0.94,"4":0.92,"5":0.89,"6":0.86,"7":0.83,"8":0.81,"9":0.78,"10":0.75,"11":0.73,"12":0.71,"15":0.65 },
+    "rounding": { "barbellKg":2.5,"barbellMicroKg":1.25,"dumbbellPairKg":2,"machineKg":5 },
+    "seedRatiosByBodyweight": {
+      "back-squat":   { "beginner": {"male":0.75,"female":0.50}, "intermediate": {"male":1.25,"female":0.85} },
+      "barbell-bench-press": { "beginner": {"male":0.50,"female":0.30}, "intermediate": {"male":0.90,"female":0.55} },
+      "deadlift":     { "beginner": {"male":1.00,"female":0.65}, "intermediate": {"male":1.50,"female":1.10} },
+      "barbell-shoulder-press": { "beginner": {"male":0.35,"female":0.20}, "intermediate": {"male":0.55,"female":0.40} }
+    },
+    "seedNote": "Ratios give a conservative working weight for ~5 reps. First 1-2 sessions autoregulate it. Accessories seed from a main lift via referenceLift+referencePct instead of a ratio."
+  },
+
+  "userProfile": {
+    "units": "kg",
+    "bodyweightKg": 80,
+    "sex": "male",
+    "experience": "intermediate",
+    "equipment": ["barbell","dumbbell","machine","cable","bodyweight"],
+    "lifts": {
+      "barbell-bench-press": { "e1rmKg": 100, "trainingMaxKg": 90, "source": "estimated", "updatedAt": "2026-06-29" },
+      "back-squat":          { "e1rmKg": 140, "trainingMaxKg": 126, "source": "tested",    "updatedAt": "2026-06-29" },
+      "deadlift":            { "e1rmKg": 170, "trainingMaxKg": 153, "source": "estimated", "updatedAt": "2026-06-29" },
+      "bent-over-barbell-row": { "e1rmKg": 90, "trainingMaxKg": 81, "source": "estimated", "updatedAt": "2026-06-29" },
+      "barbell-shoulder-press": { "e1rmKg": 60, "trainingMaxKg": 54, "source": "estimated", "updatedAt": "2026-06-29" }
+    },
+    "exerciseState": {
+      "barbell-bench-press": { "workingKg": 80, "lastSession": {"reps":[5,5,4],"rir":1}, "stallCount": 0 }
+    },
+    "stateNote": "lifts[] holds e1RM/TM per main lift (Model A). exerciseState[] is the working-weight memory per exercise slug for double progression (Model B). The engine updates these after every logged session."
+  },
+
+  "plan": "PHUL — Power Hypertrophy Upper Lower",
+  "level": "Intermediate",
+  "daysPerWeek": 4,
+  "split": "Upper/Lower",
+  "goals": ["Build muscle", "Get stronger"],
+  "planSource": "https://www.muscleandstrength.com/workouts/phul-workout",
+
+  "progressionModel": "double",
+  "deload": { "everyWeeks": 6, "method": "percent", "factor": 0.6, "trigger": "scheduledOrAfter3Stalls" },
+  "calibration": { "method": "estimateFromHistory", "fallback": "bodyweightSeed", "weekZero": false },
+
+  "guidance": {
+    "summary": "A 4-day upper/lower split that hits each muscle twice a week: two heavy 'power' days (low reps, big compounds) and two 'hypertrophy' days (higher reps, more isolation). You build strength AND size at once.",
+    "howToPickWeight": "On power days (3-5 reps) load it heavy but keep at least 1 rep in the tank. On hypertrophy days (8-12) pick a weight you can control for the bottom of the range with ~2 reps left. The app sets the number for you and adjusts it as you log sessions.",
+    "progression": "Double progression: when you hit the TOP of the rep range on every set, the weight goes up next time and reps reset to the bottom. Add 2.5 kg to upper-body lifts and 5 kg to lower-body lifts.",
+    "failureRule": "Don't train to failure. All sets end with at least 1 rep left. Struggle on heavy sets, but always finish your target reps.",
+    "rest": "About 90 seconds between sets and exercises (a little longer is fine on heavy power sets).",
+    "startConservatively": "Begin with the lower end of the set count until you're used to the workload, then add sets.",
+    "deload": "Every ~6 weeks, or if you stall on a lift 3 sessions running, take a lighter week at ~60% before pushing again.",
+    "substitutions": "Keep the main compounds (bench, squat, deadlift, row, OHP). Swap accessories/isolation for similar movements your gym has.",
+    "extras": "Ab work and cardio can go at the end of a session or on off days; light cardio after lifting supports recomposition."
+  },
+
+  "days": [
+    {
+      "day": "Day 1 — Upper Power",
+      "exercises": [
+        { "name": "Barbell Bench Press", "slug": "barbell-bench-press", "sets": "3-4", "reps": "3-5",
+          "setsMin": 3, "setsMax": 4, "repsMin": 3, "repsMax": 5,
+          "role": "main", "loadMode": "rir", "targetRIR": 1,
+          "referenceLift": "barbell-bench-press", "referencePct": null,
+          "restSec": 120, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["dumbbell-bench-press","dumbbell-incline-bench-press","barbell-incline-bench-press"] },
+
+        { "name": "Incline Dumbbell Bench Press", "slug": "dumbbell-incline-bench-press", "sets": "3-4", "reps": "6-10",
+          "setsMin": 3, "setsMax": 4, "repsMin": 6, "repsMax": 10,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "barbell-bench-press", "referencePct": 0.45, "referencePctBasis": "perDumbbell",
+          "restSec": 90, "increment": { "kg": 2 }, "progression": "double",
+          "alternates": ["barbell-incline-bench-press","dumbbell-bench-press","hammerstrength-incline-chest-press"] },
+
+        { "name": "Bent Over Row", "slug": "bent-over-barbell-row", "sets": "3-4", "reps": "3-5",
+          "setsMin": 3, "setsMax": 4, "repsMin": 3, "repsMax": 5,
+          "role": "main", "loadMode": "rir", "targetRIR": 1,
+          "referenceLift": "bent-over-barbell-row", "referencePct": null,
+          "restSec": 120, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["dumbbell-row","cable-row","lat-pulldown"] },
+
+        { "name": "Lat Pull Down", "slug": "lat-pulldown", "sets": "3-4", "reps": "6-10",
+          "setsMin": 3, "setsMax": 4, "repsMin": 6, "repsMax": 10,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "bent-over-barbell-row", "referencePct": 0.90, "referencePctBasis": "machineStack",
+          "restSec": 90, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["dumbbell-row","cable-row","pull-up"] },
+
+        { "name": "Overhead Press", "slug": "barbell-shoulder-press", "sets": "2-3", "reps": "5-8",
+          "setsMin": 2, "setsMax": 3, "repsMin": 5, "repsMax": 8,
+          "role": "main", "loadMode": "rir", "targetRIR": 1,
+          "referenceLift": "barbell-shoulder-press", "referencePct": null,
+          "restSec": 120, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["dumbbell-shoulder-press","seated-barbell-shoulder-press","dumbbell-front-raise"] },
+
+        { "name": "Barbell Curl", "slug": "barbell-curl", "sets": "2-3", "reps": "6-10",
+          "setsMin": 2, "setsMax": 3, "repsMin": 6, "repsMax": 10,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 90, "increment": { "kg": 1.25 }, "progression": "double",
+          "alternates": ["dumbbell-bicep-curl","ez-bar-curl","hammer-curls"] },
+
+        { "name": "Skullcrusher", "slug": "skullcrusher", "sets": "2-3", "reps": "6-10",
+          "setsMin": 2, "setsMax": 3, "repsMin": 6, "repsMax": 10,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 90, "increment": { "kg": 1.25 }, "progression": "double",
+          "alternates": ["dumbbell-skullcrusher","seated-tricep-press","cable-rope-tricep-extension"] }
+      ]
+    },
+    {
+      "day": "Day 2 — Lower Power",
+      "exercises": [
+        { "name": "Squat", "slug": "back-squat", "sets": "3-4", "reps": "3-5",
+          "setsMin": 3, "setsMax": 4, "repsMin": 3, "repsMax": 5,
+          "role": "main", "loadMode": "rir", "targetRIR": 1,
+          "referenceLift": "back-squat", "referencePct": null,
+          "restSec": 150, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["leg-press","leg-extension","dumbbell-squat"] },
+
+        { "name": "Deadlift", "slug": "deadlift", "sets": "3-4", "reps": "3-5",
+          "setsMin": 3, "setsMax": 4, "repsMin": 3, "repsMax": 5,
+          "role": "main", "loadMode": "rir", "targetRIR": 1,
+          "referenceLift": "deadlift", "referencePct": null,
+          "restSec": 150, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["dumbbell-romanian-deadlift","seated-leg-curl","romanian-deadlift"] },
+
+        { "name": "Leg Press", "slug": "leg-press", "sets": "3-5", "reps": "10-15",
+          "setsMin": 3, "setsMax": 5, "repsMin": 10, "repsMax": 15,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "back-squat", "referencePct": 1.50, "referencePctBasis": "machineStack",
+          "restSec": 90, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["machine-leg-press","leg-extension","back-squat"] },
+
+        { "name": "Leg Curl", "slug": "seated-leg-curl", "sets": "3-4", "reps": "6-10",
+          "setsMin": 3, "setsMax": 4, "repsMin": 6, "repsMax": 10,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 90, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["lying-hamstrings-curl","dumbbell-romanian-deadlift","leg-extension"] },
+
+        { "name": "Calf Exercise", "slug": "calf-raise", "sets": "4", "reps": "6-10",
+          "setsMin": 4, "setsMax": 4, "repsMin": 6, "repsMax": 10,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["standing-dumbbell-calf-raise","seated-machine-calf-press","calf-press"] }
+      ]
+    },
+    {
+      "day": "Day 4 — Upper Hypertrophy",
+      "exercises": [
+        { "name": "Incline Barbell Bench Press", "slug": "barbell-incline-bench-press", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "main", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "barbell-bench-press", "referencePct": 0.80,
+          "restSec": 90, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["dumbbell-incline-bench-press","barbell-bench-press","dumbbell-bench-press"] },
+
+        { "name": "Flat Bench Dumbbell Flye", "slug": "dumbbell-fly", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 75, "increment": { "kg": 2 }, "progression": "double",
+          "alternates": ["machine-fly","cable-crossover-fly","dumbbell-bench-press"] },
+
+        { "name": "Seated Cable Row", "slug": "cable-row", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "bent-over-barbell-row", "referencePct": 0.85, "referencePctBasis": "machineStack",
+          "restSec": 90, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["machine-row","lat-pulldown","dumbbell-row"] },
+
+        { "name": "One Arm Dumbbell Row", "slug": "dumbbell-row", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "bent-over-barbell-row", "referencePct": 0.35, "referencePctBasis": "perDumbbell",
+          "restSec": 75, "increment": { "kg": 2 }, "progression": "double",
+          "alternates": ["lat-pulldown","cable-row","machine-row"] },
+
+        { "name": "Dumbbell Lateral Raise", "slug": "dumbbell-lateral-raise", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 1 }, "progression": "double",
+          "alternates": ["cable-lateral-raise","machine-lateral-raise","dumbbell-front-raise"] },
+
+        { "name": "Seated Incline Dumbbell Curl", "slug": "incline-dumbbell-curl", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 1 }, "progression": "double",
+          "alternates": ["dumbbell-bicep-curl","hammer-curls","cable-bicep-curl"] },
+
+        { "name": "Cable Tricep Extension", "slug": "cable-tricep-pushdown", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["cable-rope-tricep-extension","seated-tricep-press","dumbbell-skullcrusher"] }
+      ]
+    },
+    {
+      "day": "Day 5 — Lower Hypertrophy",
+      "exercises": [
+        { "name": "Front Squat", "slug": "front-squat", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "main", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "back-squat", "referencePct": 0.70,
+          "restSec": 120, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["back-squat","leg-press","leg-extension"] },
+
+        { "name": "Barbell Lunge", "slug": "barbell-lunge", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12, "repsPerLeg": true,
+          "role": "accessory", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": "back-squat", "referencePct": 0.40,
+          "restSec": 90, "increment": { "kg": 2.5 }, "progression": "double",
+          "alternates": ["dumbbell-lunge","leg-extension","leg-press"] },
+
+        { "name": "Leg Extension", "slug": "leg-extension", "sets": "3-4", "reps": "10-15",
+          "setsMin": 3, "setsMax": 4, "repsMin": 10, "repsMax": 15,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["single-leg-leg-extension","leg-press","machine-leg-press"] },
+
+        { "name": "Leg Curl", "slug": "seated-leg-curl", "sets": "3-4", "reps": "10-15",
+          "setsMin": 3, "setsMax": 4, "repsMin": 10, "repsMax": 15,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["lying-hamstrings-curl","dumbbell-romanian-deadlift","leg-extension"] },
+
+        { "name": "Seated Calf Raise", "slug": "seated-machine-calf-press", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["standing-machine-calf-press","calf-press","standing-dumbbell-calf-raise"] },
+
+        { "name": "Calf Press", "slug": "calf-press", "sets": "3-4", "reps": "8-12",
+          "setsMin": 3, "setsMax": 4, "repsMin": 8, "repsMax": 12,
+          "role": "isolation", "loadMode": "rir", "targetRIR": 2,
+          "referenceLift": null, "referencePct": null,
+          "restSec": 60, "increment": { "kg": 5 }, "progression": "double",
+          "alternates": ["seated-machine-calf-press","standing-machine-calf-press","standing-dumbbell-calf-raise"] }
+      ]
+    }
+  ]
+}
